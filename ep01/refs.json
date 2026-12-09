@@ -1,0 +1,58 @@
+{
+ "sheets": {
+  "kairo": "MAHdRsnlMxc",
+  "kairo_faces": "MAHdRsRi1o0",
+  "kairo_desk": "MAHdRgalpGo",
+  "ren": "MAHdRmJlOXc",
+  "serin": "MAHdRuNPzQo",
+  "voice": "MAHdRgSTuA4",
+  "hedda": "MAHdR2RjKs0",
+  "tav": "MAHdR6PuRVw",
+  "malec": "MAHdR3OoyKY"
+ },
+ "places": {
+  "lane": "MAHdRq_ln8E",
+  "room": "MAHdRnbgVek",
+  "void": "MAHdRkdmStA",
+  "market": "MAHdRy9OEic",
+  "shop": "MAHdRy_fmhM",
+  "dusk": "MAHdRwEko_o",
+  "guild": "MAHdR5PElAo",
+  "rooftop": "MAHdRq_ln8E",
+  "voice_still": "MAHdRiW0nkw",
+  "hand_still": "MAHdRrWogXw"
+ },
+ "reuse": {
+  "c01": "../test-episode/places/void-v1.png",
+  "n01": "../test-episode/places/lane-v1.png",
+  "n02": "../test-episode/shots/s03.png",
+  "n03": "../test-episode/shots/s05.png",
+  "n04": "../test-episode/shots/s06.png",
+  "n05": "../test-episode/shots/s07.png",
+  "n09": "../test-episode/shots/s10.png",
+  "n10": "../test-episode/clips/clipA.mp4",
+  "n11": "../test-episode/shots/s12.png",
+  "n12": "../test-episode/shots/s14.png",
+  "n13": "../test-episode/clips/clipB.mp4",
+  "n14": "../test-episode/shots/s16.png",
+  "n16": "../test-episode/shots/s17.png",
+  "n18": "../test-episode/shots/s18.png",
+  "n21": "../test-episode/shots/s19.png",
+  "r01": "../test-episode/shots/s20.png",
+  "r02": "../test-episode/shots/s21.png"
+ },
+ "generated": {
+  "c02": "MAHdRws_a1o",
+  "c03": "MAHdR0zwDwI",
+  "c04": "MAHdR8RG0yo",
+  "c05": "MAHdRzbMRJQ",
+  "c06": "MAHdR1GPVQk",
+  "c07": "MAHdR-rTtF4",
+  "c08": "MAHdRz953DI",
+  "c09": "MAHdRyWdLws",
+  "c10": "MAHdR4N15Dc",
+  "c11": "MAHdRyINgZ8",
+  "c12": "MAHdR99qeH4",
+  "m01": "MAHdR7Z3MG8"
+ }
+}

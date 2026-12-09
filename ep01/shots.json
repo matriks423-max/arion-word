@@ -1,0 +1,2100 @@
+[
+ {
+  "id": "c01",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [],
+  "move": "in",
+  "sfx": [
+   "void_wind",
+   "chimes"
+  ],
+  "clip": false,
+  "prompt": "Black void, cracked gold light like a broken sky, floating stone fragments drifting slowly, no people.",
+  "lines": []
+ },
+ {
+  "id": "c02",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "down",
+  "sfx": [
+   "void_wind",
+   "fall_whoosh"
+  ],
+  "clip": true,
+  "prompt": "Kairo falling through the void, coat flaring, gold cracks streaming past him, seen from below.",
+  "lines": [
+   {
+    "id": "c02_1",
+    "who": "NARR",
+    "text": "Every night it is the same fall.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c03",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "void_wind"
+  ],
+  "clip": false,
+  "prompt": "Kairo lands on one knee on a floating stone platform, hand flat on the stone, looking up.",
+  "lines": [
+   {
+    "id": "c03_1",
+    "who": "NARR",
+    "text": "And every night, it ends at the same place.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c04",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "up",
+  "sfx": [
+   "wall_hum"
+  ],
+  "clip": false,
+  "prompt": "Kairo small at the bottom of frame, before him an endless wall of smooth dark stone rising into the gold-cracked dark, no top visible.",
+  "lines": [
+   {
+    "id": "c04_1",
+    "who": "KAIRO",
+    "text": "The wall again.",
+    "note": "whisper"
+   }
+  ]
+ },
+ {
+  "id": "c05",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "wall_hum"
+  ],
+  "clip": false,
+  "prompt": "Close: Kairo's ink-stained right hand pressed against the dark wall, faint gold lines under his palm.",
+  "lines": [
+   {
+    "id": "c05_1",
+    "who": "KAIRO",
+    "text": "What's behind you? What are you keeping out?",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c06",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "voice"
+  ],
+  "move": "in",
+  "sfx": [
+   "voice_shimmer"
+  ],
+  "clip": false,
+  "prompt": "The Voice standing behind Kairo at a distance, tall golden outline, dark inside, no face.",
+  "lines": [
+   {
+    "id": "c06_1",
+    "who": "VOICE",
+    "text": "Not keeping out, Kairo. Keeping in.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c07",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "hold",
+  "sfx": [
+   "voice_shimmer"
+  ],
+  "clip": false,
+  "prompt": "Kairo turning his head over his shoulder, eyes wide, gold light on his face.",
+  "lines": [
+   {
+    "id": "c07_1",
+    "who": "KAIRO",
+    "text": "You. You always come when it gets bad. Is it bad tonight?",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c08",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "voice"
+  ],
+  "move": "in",
+  "sfx": [
+   "voice_shimmer"
+  ],
+  "clip": false,
+  "prompt": "The Voice closer, its outline flickering, fragments of light drifting off its shoulders.",
+  "lines": [
+   {
+    "id": "c08_1",
+    "who": "VOICE",
+    "text": "You have already made this choice. You will make it again.",
+    "note": ""
+   },
+   {
+    "id": "c08_2",
+    "who": "VOICE",
+    "text": "The third time, you get it right.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c09",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "wall_hum"
+  ],
+  "clip": false,
+  "prompt": "Close on Kairo's face, confused, angry, scared.",
+  "lines": [
+   {
+    "id": "c09_1",
+    "who": "KAIRO",
+    "text": "What choice? I haven't chosen anything. I draw pictures and carry crates.",
+    "note": ""
+   },
+   {
+    "id": "c09_2",
+    "who": "VOICE",
+    "text": "I know. Wake up now. You are holding your breath.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "hold",
+  "sfx": [
+   "snap_silence",
+   "gasp"
+  ],
+  "clip": false,
+  "prompt": "Kairo jolting awake at his desk in the dark attic room, face lifted from the paper, a guttered candle, grey pre-dawn window.",
+  "lines": []
+ },
+ {
+  "id": "c11",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "room",
+  "chars": [],
+  "move": "in",
+  "sfx": [
+   "stove_tick",
+   "city_hum"
+  ],
+  "clip": false,
+  "prompt": "Close on the desk: a fresh ink drawing of an impossible city with a tall spiral tower, ink still wet, pen lying across it.",
+  "lines": [
+   {
+    "id": "c11_1",
+    "who": "NARR",
+    "text": "Kairo Voss has drawn places he has never been since he was twelve.",
+    "note": ""
+   },
+   {
+    "id": "c11_2",
+    "who": "NARR",
+    "text": "He never remembers drawing them.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "stove_tick",
+   "city_hum"
+  ],
+  "clip": false,
+  "prompt": "Kairo staring at the spiral-tower drawing, rubbing ink off his right hand with his thumb.",
+  "lines": [
+   {
+    "id": "c12_1",
+    "who": "KAIRO",
+    "text": "Spiral tower. That's new.",
+    "note": ""
+   },
+   {
+    "id": "c12_2",
+    "who": "KAIRO",
+    "text": "Nobody builds like that. Nobody's that stupid.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "t01",
+  "part": "COLD OPEN \u2014 The wall",
+  "place": "title",
+  "chars": [],
+  "move": "hold",
+  "sfx": [
+   "title_hit"
+  ],
+  "clip": false,
+  "prompt": "TITLE",
+  "lines": []
+ },
+ {
+  "id": "m01",
+  "part": "PART 1 \u2014 Morning",
+  "place": "lane",
+  "chars": [],
+  "move": "right",
+  "sfx": [
+   "dawn_birds",
+   "city_hum"
+  ],
+  "clip": false,
+  "prompt": "Ashburn Lane at dawn: narrow street, leaning stone and timber houses, laundry lines, coal smoke, half the iron lamp brackets dark, ancient black stone showing through cracked paving.",
+  "lines": [
+   {
+    "id": "m01_1",
+    "who": "NARR",
+    "text": "The outer districts of Caelum City are built on top of something older.",
+    "note": ""
+   },
+   {
+    "id": "m01_2",
+    "who": "NARR",
+    "text": "The new stone cracks. The old stone underneath never does.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m02",
+  "part": "PART 1 \u2014 Morning",
+  "place": "lane",
+  "chars": [],
+  "move": "in",
+  "sfx": [
+   "city_hum"
+  ],
+  "clip": false,
+  "prompt": "A dead resonance lamp in its iron bracket, glass tube grey and empty, a working amber lamp further down the street.",
+  "lines": [
+   {
+    "id": "m02_1",
+    "who": "NARR",
+    "text": "The lamps are filled with light the Guild sells by the tube. When one dies here, it stays dead for months.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m03",
+  "part": "PART 1 \u2014 Morning",
+  "place": "market",
+  "chars": [
+   "kairo"
+  ],
+  "move": "left",
+  "sfx": [
+   "market_morning",
+   "crate_thud"
+  ],
+  "clip": false,
+  "prompt": "Morning market under awnings, Kairo carrying a heavy crate of turnips on his shoulder between stalls, breath steaming.",
+  "lines": [
+   {
+    "id": "m03_1",
+    "who": "NARR",
+    "text": "Kairo carries crates in the morning. Cash in hand. No questions.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m04",
+  "part": "PART 1 \u2014 Morning",
+  "place": "market",
+  "chars": [
+   "kairo"
+  ],
+  "move": "hold",
+  "sfx": [
+   "market_morning",
+   "crate_thud"
+  ],
+  "clip": false,
+  "prompt": "Kairo setting the crate down beside a stall, wiping his forehead, a stallholder's hand pressing two coins into his palm.",
+  "lines": [
+   {
+    "id": "m04_1",
+    "who": "KAIRO",
+    "text": "Two? It was three yesterday.",
+    "note": ""
+   },
+   {
+    "id": "m04_2",
+    "who": "NARR",
+    "text": "The turnip seller said turnips were cheaper today. Kairo did not point out that turnips weigh the same.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m05",
+  "part": "PART 1 \u2014 Morning",
+  "place": "lane",
+  "chars": [
+   "kairo"
+  ],
+  "move": "right",
+  "sfx": [
+   "city_hum",
+   "footsteps"
+  ],
+  "clip": false,
+  "prompt": "Kairo walking down Ashburn Lane with his hands in his jacket pockets, sketchbook under his arm, past a dark lamp patch.",
+  "lines": []
+ },
+ {
+  "id": "m06",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [],
+  "move": "in",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Exterior of a narrow corner shopfront, a hand-painted sign with a clock and a spanner, on the stone wall beside it faded painted words ARION REMEMBERS half covered by a poster.",
+  "lines": []
+ },
+ {
+  "id": "m07",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [],
+  "move": "right",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Inside Ren's Clock and Repair: a deep narrow shop, a whole wall of clocks of every size, each showing a different time, brass and oil and morning light.",
+  "lines": [
+   {
+    "id": "m07_1",
+    "who": "NARR",
+    "text": "Two Ashburn Lane. Ren's Clock and Repair.",
+    "note": ""
+   },
+   {
+    "id": "m07_2",
+    "who": "NARR",
+    "text": "Every clock on that wall tells a different time. Ren winds every one of them each morning.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m08",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "ren"
+  ],
+  "move": "in",
+  "sfx": [
+   "clock_wall",
+   "tools"
+  ],
+  "clip": false,
+  "prompt": "Ren at his workbench under the window, jeweller's loupe in one eye, tiny screwdriver in hand, three opened mechanisms in front of him.",
+  "lines": [
+   {
+    "id": "m08_1",
+    "who": "REN",
+    "text": "You're four minutes late.",
+    "note": ""
+   },
+   {
+    "id": "m08_2",
+    "who": "KAIRO",
+    "text": "I'm not late. I never said I'd come.",
+    "note": ""
+   },
+   {
+    "id": "m08_3",
+    "who": "REN",
+    "text": "You come every day at seven. Today it's four past. That's late. I don't make the rules.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m09",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "kairo",
+   "ren"
+  ],
+  "move": "hold",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Kairo leaning on the counter, Ren grinning up at him with the loupe still in one eye.",
+  "lines": [
+   {
+    "id": "m09_1",
+    "who": "REN",
+    "text": "You look terrible, by the way. Worse than usual. And usual is quite bad.",
+    "note": ""
+   },
+   {
+    "id": "m09_2",
+    "who": "KAIRO",
+    "text": "I slept at the desk.",
+    "note": ""
+   },
+   {
+    "id": "m09_3",
+    "who": "REN",
+    "text": "Again. You know beds are designed for that, right? Flat. Soft. Very good technology.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m10",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "ren"
+  ],
+  "move": "in",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Ren holding up his left wrist, tapping a battered mechanical watch.",
+  "lines": [
+   {
+    "id": "m10_1",
+    "who": "KAIRO",
+    "text": "What time is it, then?",
+    "note": ""
+   },
+   {
+    "id": "m10_2",
+    "who": "REN",
+    "text": "Seven oh six.",
+    "note": ""
+   },
+   {
+    "id": "m10_3",
+    "who": "KAIRO",
+    "text": "Your watch says ten to nine.",
+    "note": ""
+   },
+   {
+    "id": "m10_4",
+    "who": "REN",
+    "text": "My watch is never right. I am. Different jobs.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m11",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Kairo looking at one old clock in the middle of the wall, a dark wooden clock that has stopped, hands at three and twelve.",
+  "lines": [
+   {
+    "id": "m11_1",
+    "who": "KAIRO",
+    "text": "That one's stopped.",
+    "note": ""
+   },
+   {
+    "id": "m11_2",
+    "who": "REN",
+    "text": "That one's always stopped. Twelve past three. Oldest clock I own.",
+    "note": ""
+   },
+   {
+    "id": "m11_3",
+    "who": "KAIRO",
+    "text": "So fix it. You fix everything.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m12",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "ren"
+  ],
+  "move": "hold",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Ren looking at the stopped clock, the smile fading for a moment, warm brown eyes serious.",
+  "lines": [
+   {
+    "id": "m12_1",
+    "who": "REN",
+    "text": "Some things aren't broken, Kairo. They're just stopped where they mean to be.",
+    "note": ""
+   },
+   {
+    "id": "m12_2",
+    "who": "REN",
+    "text": "Anyway. Bread? I bought too much bread. I always buy too much bread.",
+    "note": "brightly again"
+   }
+  ]
+ },
+ {
+  "id": "m13",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "kairo",
+   "ren"
+  ],
+  "move": "in",
+  "sfx": [
+   "clock_wall",
+   "paper"
+  ],
+  "clip": false,
+  "prompt": "Kairo opening his sketchbook on the workbench to the spiral-tower drawing, Ren leaning over it.",
+  "lines": [
+   {
+    "id": "m13_1",
+    "who": "KAIRO",
+    "text": "Look what I did last night. Without asking myself first.",
+    "note": ""
+   },
+   {
+    "id": "m13_2",
+    "who": "REN",
+    "text": "Oh good. Another one of your weird city maps.",
+    "note": ""
+   },
+   {
+    "id": "m13_3",
+    "who": "KAIRO",
+    "text": "Spiral tower. Look at it. It goes round the wrong way.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m14",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [],
+  "move": "in",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Close on the drawing: a dense impossible city, at its centre the spiral tower twisting up into a cracked sky.",
+  "lines": [
+   {
+    "id": "m14_1",
+    "who": "REN",
+    "text": "How can a tower go round the wrong way?",
+    "note": ""
+   },
+   {
+    "id": "m14_2",
+    "who": "KAIRO",
+    "text": "I don't know. That's what makes it wrong.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m15",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "ren"
+  ],
+  "move": "hold",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Ren laughing, but his eyes stay on the drawing a moment too long.",
+  "lines": [
+   {
+    "id": "m15_1",
+    "who": "REN",
+    "text": "You should sell them. Rich people in the inner city love art nobody understands.",
+    "note": ""
+   },
+   {
+    "id": "m15_2",
+    "who": "KAIRO",
+    "text": "I'd have to explain where I got them.",
+    "note": ""
+   },
+   {
+    "id": "m15_3",
+    "who": "REN",
+    "text": "Tell them a dream. Rich people love dreams too.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m16",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "kairo",
+   "ren"
+  ],
+  "move": "out",
+  "sfx": [
+   "clock_wall",
+   "door_bell"
+  ],
+  "clip": false,
+  "prompt": "Kairo at the shop door with a loaf of bread under his arm, Ren waving from the bench.",
+  "lines": [
+   {
+    "id": "m16_1",
+    "who": "REN",
+    "text": "Hedda tonight?",
+    "note": ""
+   },
+   {
+    "id": "m16_2",
+    "who": "KAIRO",
+    "text": "Hedda tonight.",
+    "note": ""
+   },
+   {
+    "id": "m16_3",
+    "who": "REN",
+    "text": "Don't touch anything that bites.",
+    "note": ""
+   },
+   {
+    "id": "m16_4",
+    "who": "KAIRO",
+    "text": "Everything she sells bites. That's why she pays me.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m17",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "ren"
+  ],
+  "move": "in",
+  "sfx": [
+   "clock_wall_stop"
+  ],
+  "clip": false,
+  "prompt": "Ren alone in the shop, staring at the clock wall; for one moment every clock's hands point to the same time.",
+  "lines": [
+   {
+    "id": "m17_1",
+    "who": "NARR",
+    "text": "Ren has never told anyone what happens to him when he is alone with the clocks.",
+    "note": ""
+   },
+   {
+    "id": "m17_2",
+    "who": "NARR",
+    "text": "For one second, all of them are right.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "m18",
+  "part": "PART 1 \u2014 Morning",
+  "place": "shop",
+  "chars": [
+   "ren"
+  ],
+  "move": "in",
+  "sfx": [
+   "clock_wall"
+  ],
+  "clip": false,
+  "prompt": "Close on Ren pressing two fingers against his temple, eyes shut, a headache, the clocks behind him back to different times.",
+  "lines": [
+   {
+    "id": "m18_1",
+    "who": "REN",
+    "text": "Not today. Not today, please.",
+    "note": "quietly"
+   }
+  ]
+ },
+ {
+  "id": "d01",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [],
+  "move": "right",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "The Dusk Market at sunset: three narrow alleys behind a bathhouse, lanterns being lit, stalls of food, tools, cloth, steam, crowds.",
+  "lines": [
+   {
+    "id": "d01_1",
+    "who": "NARR",
+    "text": "Behind the Ninth Ward bathhouse, two hours before sunset, the Dusk Market opens.",
+    "note": ""
+   },
+   {
+    "id": "d01_2",
+    "who": "NARR",
+    "text": "Nobody here asks where things come from. That is the whole point of it.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d02",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "hedda"
+  ],
+  "move": "in",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "Hedda's appraisal stall: shelves of old objects, carved stones, rings, a cracked mirror; Hedda behind it in shawls with spectacles on a chain.",
+  "lines": [
+   {
+    "id": "d02_1",
+    "who": "HEDDA",
+    "text": "You're late, boy. I've got three pieces and a customer who thinks he's clever.",
+    "note": ""
+   },
+   {
+    "id": "d02_2",
+    "who": "KAIRO",
+    "text": "Everyone thinks they're clever, Hedda.",
+    "note": ""
+   },
+   {
+    "id": "d02_3",
+    "who": "HEDDA",
+    "text": "This one has money. That makes him dangerous and stupid at the same time.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d03",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "kairo",
+   "hedda"
+  ],
+  "move": "hold",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "Kairo behind the stall beside Hedda, pulling his sleeve back; Hedda sliding a small dark-wood music box toward him.",
+  "lines": [
+   {
+    "id": "d03_1",
+    "who": "HEDDA",
+    "text": "Bare hands. He says it's from a family estate in the inner city. I say it's from a pawnbroker in the Fourth Ward.",
+    "note": ""
+   },
+   {
+    "id": "d03_2",
+    "who": "KAIRO",
+    "text": "And if you're right?",
+    "note": ""
+   },
+   {
+    "id": "d03_3",
+    "who": "HEDDA",
+    "text": "Then I pay half and we both eat tonight.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d04",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "echo_sight"
+  ],
+  "clip": false,
+  "prompt": "Close: Kairo's ink-stained fingers touching the music box lid, faint gold shimmer at his fingertips.",
+  "lines": [
+   {
+    "id": "d04_1",
+    "who": "NARR",
+    "text": "The Guild calls it Echo Sight. Objects remember. Some people can feel what they remember.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d05",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "echo_sight",
+   "music_box"
+  ],
+  "clip": false,
+  "prompt": "Kairo's eyes half-closed, the market around him blurred and doubled, a ghostly second scene overlaid: a young woman winding the same music box in a small bare room.",
+  "lines": [
+   {
+    "id": "d05_1",
+    "who": "KAIRO",
+    "text": "A girl. Fourth Ward. She wound it every night so she could sleep.",
+    "note": ""
+   },
+   {
+    "id": "d05_2",
+    "who": "KAIRO",
+    "text": "She sold it to buy medicine. She cried when she handed it over.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d06",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "hedda"
+  ],
+  "move": "hold",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "Hedda nodding grimly, writing a price on a tag with a pencil.",
+  "lines": [
+   {
+    "id": "d06_1",
+    "who": "HEDDA",
+    "text": "Pawnbroker. I knew it. Family estate, my left foot.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d07",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "echo_sight"
+  ],
+  "clip": false,
+  "prompt": "Kairo touching a second object, a small grey carved stone; he flinches back, the world behind him splitting into two cities overlaid.",
+  "lines": [
+   {
+    "id": "d07_1",
+    "who": "KAIRO",
+    "text": "Not that one. Hedda, not that one.",
+    "note": ""
+   },
+   {
+    "id": "d07_2",
+    "who": "HEDDA",
+    "text": "What's wrong with it?",
+    "note": ""
+   },
+   {
+    "id": "d07_3",
+    "who": "KAIRO",
+    "text": "It's old. It's very old. It's looking back at me.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d08",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "double_world"
+  ],
+  "clip": true,
+  "prompt": "Kairo standing in the market while the market dissolves into another city: tall smooth dark stone buildings, a spiral tower on the horizon, the two places overlapping like double exposure.",
+  "lines": [
+   {
+    "id": "d08_1",
+    "who": "NARR",
+    "text": "It does not hurt. It never hurts.",
+    "note": ""
+   },
+   {
+    "id": "d08_2",
+    "who": "NARR",
+    "text": "It is like standing in two places, and only one of them has the floor.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d09",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "kairo"
+  ],
+  "move": "hold",
+  "sfx": [
+   "dusk_crowd",
+   "breath"
+  ],
+  "clip": false,
+  "prompt": "Kairo gripping the edge of the stall with both hands, head down, breathing slowly, sweat on his forehead.",
+  "lines": [
+   {
+    "id": "d09_1",
+    "who": "HEDDA",
+    "text": "Boy. Kairo. Look at me. Count the lanterns.",
+    "note": ""
+   },
+   {
+    "id": "d09_2",
+    "who": "KAIRO",
+    "text": "One. Two. Three. I'm fine. I'm here.",
+    "note": ""
+   },
+   {
+    "id": "d09_3",
+    "who": "HEDDA",
+    "text": "You're grey as a fish. Sit.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d10",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "hedda"
+  ],
+  "move": "in",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "Hedda wrapping the grey stone in a cloth and putting it under the counter without looking at it.",
+  "lines": [
+   {
+    "id": "d10_1",
+    "who": "HEDDA",
+    "text": "That one goes back to whoever brought it. I don't sell things that look back.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d11",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "tav"
+  ],
+  "move": "right",
+  "sfx": [
+   "dusk_crowd",
+   "footsteps"
+  ],
+  "clip": false,
+  "prompt": "Inspector Tav in a worn grey Guild coat walking slowly through the market crowd, hands behind her back, people stepping aside without looking at her.",
+  "lines": [
+   {
+    "id": "d11_1",
+    "who": "NARR",
+    "text": "Inspector Tav runs the Warden's Post on Ashburn Lane. Seven years in a job nobody expected her to last one.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d12",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "tav",
+   "kairo"
+  ],
+  "move": "hold",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "Tav stopping at Hedda's stall, looking at Kairo sitting on a crate, her expression neither friendly nor hostile.",
+  "lines": [
+   {
+    "id": "d12_1",
+    "who": "TAV",
+    "text": "Evening, Voss. You look like you've seen something.",
+    "note": ""
+   },
+   {
+    "id": "d12_2",
+    "who": "KAIRO",
+    "text": "Just tired, Inspector.",
+    "note": ""
+   },
+   {
+    "id": "d12_3",
+    "who": "TAV",
+    "text": "Everyone is tired. Not everyone has a file.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d13",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "tav"
+  ],
+  "move": "in",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "Close on Tav, lowering her voice, a tired practical face.",
+  "lines": [
+   {
+    "id": "d13_1",
+    "who": "TAV",
+    "text": "One incident in two years. Keep it at one.",
+    "note": ""
+   },
+   {
+    "id": "d13_2",
+    "who": "TAV",
+    "text": "Three, and it's out of my hands. I'd rather it stayed in my hands.",
+    "note": ""
+   },
+   {
+    "id": "d13_3",
+    "who": "KAIRO",
+    "text": "So would I.",
+    "note": ""
+   },
+   {
+    "id": "d13_4",
+    "who": "TAV",
+    "text": "Good. Then we want the same thing. That's rarer than you'd think.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d14",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "serin"
+  ],
+  "move": "in",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "In the crowd behind, a young woman in plain dark civilian clothes, auburn hair loose, watching Kairo over a cup of tea at a food stall.",
+  "lines": [
+   {
+    "id": "d14_1",
+    "who": "NARR",
+    "text": "Not everyone in the Dusk Market is off duty.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d15",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "serin"
+  ],
+  "move": "in",
+  "sfx": [
+   "dusk_crowd"
+  ],
+  "clip": false,
+  "prompt": "Close on Serin, grey-green eyes on Kairo, two fingers touching her left temple, deciding.",
+  "lines": [
+   {
+    "id": "d15_1",
+    "who": "SERIN",
+    "text": "Subject used Echo Sight in public. Unlicensed. Paid work.",
+    "note": "to herself"
+   },
+   {
+    "id": "d15_2",
+    "who": "SERIN",
+    "text": "That's a report.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "d16",
+  "part": "PART 2 \u2014 The Dusk Market",
+  "place": "dusk",
+  "chars": [
+   "serin"
+  ],
+  "move": "in",
+  "sfx": [
+   "dusk_crowd",
+   "paper"
+  ],
+  "clip": false,
+  "prompt": "Serin's hands writing in a small black notebook, neat lettering not readable, the tea cup beside it going cold.",
+  "lines": [
+   {
+    "id": "d16_1",
+    "who": "SERIN",
+    "text": "Or it's a boy reading a music box for an old woman so they can both eat.",
+    "note": "to herself"
+   },
+   {
+    "id": "d16_2",
+    "who": "SERIN",
+    "text": "Write what you saw, Alda. Not what you feel about it.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n01",
+  "part": "PART 3 \u2014 Night",
+  "place": "lane",
+  "chars": [],
+  "move": "up",
+  "sfx": [
+   "night_hum",
+   "wind"
+  ],
+  "clip": false,
+  "prompt": "Ashburn Lane at night, almost all lamps dark, one window lit on the third floor of a tall leaning building.",
+  "lines": [
+   {
+    "id": "n01_1",
+    "who": "NARR",
+    "text": "Fourteen Ashburn Lane. Third floor. Kairo's room sits on stone older than the city.",
+    "note": ""
+   },
+   {
+    "id": "n01_2",
+    "who": "NARR",
+    "text": "People who sleep in this building have very vivid dreams. Nobody talks about it.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n02",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "stove_tick",
+   "night_hum"
+  ],
+  "clip": false,
+  "prompt": "Kairo at his desk by candlelight drawing fast, the walls behind him covered in chalk and charcoal drawings of impossible streets.",
+  "lines": []
+ },
+ {
+  "id": "n03",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "pen_scratch",
+   "night_hum"
+  ],
+  "clip": false,
+  "prompt": "Close on Kairo's face, tired amber eyes fixed on the page, small scar above his left eyebrow lit by the candle.",
+  "lines": [
+   {
+    "id": "n03_1",
+    "who": "KAIRO",
+    "text": "Stop. You don't need to finish it. You never need to finish it.",
+    "note": "to himself"
+   },
+   {
+    "id": "n03_2",
+    "who": "KAIRO",
+    "text": "I tried stopping. Eight months. The visions got worse.",
+    "note": "to himself"
+   }
+  ]
+ },
+ {
+  "id": "n04",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "ren"
+  ],
+  "move": "out",
+  "sfx": [
+   "door_bang"
+  ],
+  "clip": false,
+  "prompt": "The door banging open, Ren in the doorway in a faded jacket, a paper bag in one hand, out of breath.",
+  "lines": [
+   {
+    "id": "n04_1",
+    "who": "REN",
+    "text": "Ten past two. You're still up. Of course you're still up.",
+    "note": ""
+   },
+   {
+    "id": "n04_2",
+    "who": "KAIRO",
+    "text": "How did you know I'd be up?",
+    "note": ""
+   },
+   {
+    "id": "n04_3",
+    "who": "REN",
+    "text": "Because it's ten past two, and you're you.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n05",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo",
+   "ren"
+  ],
+  "move": "hold",
+  "sfx": [
+   "paper_bag"
+  ],
+  "clip": false,
+  "prompt": "Ren dropping the paper bag of bread on the desk beside the drawing, Kairo barely looking up.",
+  "lines": [
+   {
+    "id": "n05_1",
+    "who": "REN",
+    "text": "Eat. You look like one of my clocks. Broken, and loud about it.",
+    "note": ""
+   },
+   {
+    "id": "n05_2",
+    "who": "KAIRO",
+    "text": "Your clocks aren't loud.",
+    "note": ""
+   },
+   {
+    "id": "n05_3",
+    "who": "REN",
+    "text": "You haven't heard them at night. They argue.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n06",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "ren"
+  ],
+  "move": "in",
+  "sfx": [
+   "stove_tick"
+  ],
+  "clip": false,
+  "prompt": "Ren sitting on the edge of the sleeping platform, turning a clock key between his fingers, looking at the floor.",
+  "lines": [
+   {
+    "id": "n06_1",
+    "who": "REN",
+    "text": "Can I tell you something stupid?",
+    "note": ""
+   },
+   {
+    "id": "n06_2",
+    "who": "KAIRO",
+    "text": "You usually don't ask first.",
+    "note": ""
+   },
+   {
+    "id": "n06_3",
+    "who": "REN",
+    "text": "Lately I lose time. Not much. A minute. Two. I look up and the clocks have moved.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n07",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "stove_tick"
+  ],
+  "clip": false,
+  "prompt": "Kairo putting down his pen, turning to face Ren properly for the first time.",
+  "lines": [
+   {
+    "id": "n07_1",
+    "who": "KAIRO",
+    "text": "Since when?",
+    "note": ""
+   },
+   {
+    "id": "n07_2",
+    "who": "REN",
+    "text": "Since nothing. Forget it. Overwork. Too much bread.",
+    "note": ""
+   },
+   {
+    "id": "n07_3",
+    "who": "KAIRO",
+    "text": "Ren.",
+    "note": ""
+   },
+   {
+    "id": "n07_4",
+    "who": "REN",
+    "text": "I'm fine. You're the one with the file. One of us has to be the boring one.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n08",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo",
+   "ren"
+  ],
+  "move": "hold",
+  "sfx": [
+   "stove_tick"
+  ],
+  "clip": false,
+  "prompt": "The two friends in candlelight, Ren grinning too hard, Kairo watching him and not believing it.",
+  "lines": [
+   {
+    "id": "n08_1",
+    "who": "KAIRO",
+    "text": "You'd tell me. If it was bad.",
+    "note": ""
+   },
+   {
+    "id": "n08_2",
+    "who": "REN",
+    "text": "Course I would.",
+    "note": "a beat too late"
+   }
+  ]
+ },
+ {
+  "id": "n09",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [],
+  "move": "in",
+  "sfx": [
+   "candle_bend"
+  ],
+  "clip": false,
+  "prompt": "Close: the candle flame bending sideways though there is no wind, the shadows on the drawn walls stretching.",
+  "lines": [
+   {
+    "id": "n09_1",
+    "who": "REN",
+    "text": "Kairo. The candle.",
+    "note": ""
+   },
+   {
+    "id": "n09_2",
+    "who": "KAIRO",
+    "text": "I see it.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n10",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "gold_rise"
+  ],
+  "clip": true,
+  "prompt": "Kairo's right hand flat on the drawing, gold light spreading out from under his fingers along every ink line of the spiral-tower city.",
+  "lines": [
+   {
+    "id": "n10_1",
+    "who": "REN",
+    "text": "That's new. That's very new. Is that new?",
+    "note": ""
+   },
+   {
+    "id": "n10_2",
+    "who": "KAIRO",
+    "text": "I can't, I can't lift my hand.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n11",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "ren"
+  ],
+  "move": "out",
+  "sfx": [
+   "gold_rise"
+  ],
+  "clip": false,
+  "prompt": "Ren stepping back against the wall, gold light on his face, scared, reaching toward Kairo and stopping.",
+  "lines": [
+   {
+    "id": "n11_1",
+    "who": "REN",
+    "text": "Kairo. Kairo, your hand!",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n12",
+  "part": "PART 3 \u2014 Night",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "whiteout",
+   "void_wind"
+  ],
+  "clip": false,
+  "prompt": "Whiteout into the void: Kairo standing alone and small on the stone platform among floating ruins.",
+  "lines": [
+   {
+    "id": "n12_1",
+    "who": "NARR",
+    "text": "This time he does not fall. This time he is simply there.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n13",
+  "part": "PART 3 \u2014 Night",
+  "place": "void",
+  "chars": [
+   "voice"
+  ],
+  "move": "hold",
+  "sfx": [
+   "voice_shimmer"
+  ],
+  "clip": true,
+  "prompt": "The Voice appearing on the platform before him, its golden outline flickering on and off before it settles.",
+  "lines": [
+   {
+    "id": "n13_1",
+    "who": "VOICE",
+    "text": "You drew it right. Every line. You always did.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n14",
+  "part": "PART 3 \u2014 Night",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "void_wind"
+  ],
+  "clip": false,
+  "prompt": "Kairo reaching out toward the Voice, open hand, gold fragments drifting between them.",
+  "lines": [
+   {
+    "id": "n14_1",
+    "who": "KAIRO",
+    "text": "Who are you? Just tell me that. Just one straight answer.",
+    "note": ""
+   },
+   {
+    "id": "n14_2",
+    "who": "VOICE",
+    "text": "If I told you, you would stop being safe. I have waited too long to watch you stop being safe.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n15",
+  "part": "PART 3 \u2014 Night",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "hold",
+  "sfx": [
+   "void_wind"
+  ],
+  "clip": false,
+  "prompt": "Kairo with his hand still out, angry tears in his eyes, the void glowing behind him.",
+  "lines": [
+   {
+    "id": "n15_1",
+    "who": "KAIRO",
+    "text": "Safe? They wrote me down as dangerous. I count my breaths so I don't scare people.",
+    "note": ""
+   },
+   {
+    "id": "n15_2",
+    "who": "KAIRO",
+    "text": "Nothing about this is safe.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n16",
+  "part": "PART 3 \u2014 Night",
+  "place": "void",
+  "chars": [
+   "voice"
+  ],
+  "move": "in",
+  "sfx": [
+   "voice_shimmer"
+  ],
+  "clip": false,
+  "prompt": "The Voice very close, its dark faceless head tilted toward Kairo like someone listening to a child.",
+  "lines": [
+   {
+    "id": "n16_1",
+    "who": "VOICE",
+    "text": "I know. I am sorry. I am more sorry than you can carry.",
+    "note": ""
+   },
+   {
+    "id": "n16_2",
+    "who": "VOICE",
+    "text": "Listen now. Someone is watching you tonight. Don't let her see the drawing.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n17",
+  "part": "PART 3 \u2014 Night",
+  "place": "void",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "void_wind"
+  ],
+  "clip": false,
+  "prompt": "Kairo looking up sharply.",
+  "lines": [
+   {
+    "id": "n17_1",
+    "who": "KAIRO",
+    "text": "Her? Who is her?",
+    "note": ""
+   },
+   {
+    "id": "n17_2",
+    "who": "VOICE",
+    "text": "Breathe, Kairo. Your friend is counting for you.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n18",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo",
+   "ren"
+  ],
+  "move": "hold",
+  "sfx": [
+   "snap_silence",
+   "gasp"
+  ],
+  "clip": false,
+  "prompt": "Snap back: Kairo on the floor of his room, Ren kneeling beside him holding his shoulders, the candle out, moonlight.",
+  "lines": [
+   {
+    "id": "n18_1",
+    "who": "REN",
+    "text": "Breathe. Two, three, four. Breathe. Hey. Hey! There you are.",
+    "note": ""
+   },
+   {
+    "id": "n18_2",
+    "who": "KAIRO",
+    "text": "How long?",
+    "note": ""
+   },
+   {
+    "id": "n18_3",
+    "who": "REN",
+    "text": "Forty-one seconds. I counted. I always count.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n19",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "ren"
+  ],
+  "move": "in",
+  "sfx": [
+   "night_hum"
+  ],
+  "clip": false,
+  "prompt": "Close on Ren's face, frightened and trying to hide it, sweat on his forehead.",
+  "lines": [
+   {
+    "id": "n19_1",
+    "who": "REN",
+    "text": "Your hand was on fire, Kairo. Gold fire. And the paper didn't even burn.",
+    "note": ""
+   },
+   {
+    "id": "n19_2",
+    "who": "KAIRO",
+    "text": "I know.",
+    "note": ""
+   },
+   {
+    "id": "n19_3",
+    "who": "REN",
+    "text": "You know? You know?",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n20",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "night_hum"
+  ],
+  "clip": false,
+  "prompt": "Kairo sitting up against the wall, holding his right hand, the ink lines on it faintly glowing and fading.",
+  "lines": [
+   {
+    "id": "n20_1",
+    "who": "KAIRO",
+    "text": "There's a voice. In the visions. It's been there for years.",
+    "note": ""
+   },
+   {
+    "id": "n20_2",
+    "who": "KAIRO",
+    "text": "Tonight it said someone is watching me.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "n21",
+  "part": "PART 3 \u2014 Night",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "right",
+  "sfx": [
+   "night_hum"
+  ],
+  "clip": false,
+  "prompt": "Kairo turning his head slowly to look at the narrow dark window.",
+  "lines": []
+ },
+ {
+  "id": "r01",
+  "part": "PART 4 \u2014 The report",
+  "place": "rooftop",
+  "chars": [
+   "serin"
+  ],
+  "move": "in",
+  "sfx": [
+   "night_wind"
+  ],
+  "clip": false,
+  "prompt": "Across the lane, Serin crouched on a slate rooftop in the dark, now in her slate-grey Guild jacket with her hair in a high bun, a small notebook open.",
+  "lines": [
+   {
+    "id": "r01_1",
+    "who": "NARR",
+    "text": "Across Ashburn Lane, someone writes his name in a Guild report.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "r02",
+  "part": "PART 4 \u2014 The report",
+  "place": "rooftop",
+  "chars": [
+   "serin"
+  ],
+  "move": "in",
+  "sfx": [
+   "night_wind"
+  ],
+  "clip": false,
+  "prompt": "Close: Serin's right hand on her knee, thumb turning a silver ring; inside the band, a faint inscription of strange old script catches the moonlight.",
+  "lines": [
+   {
+    "id": "r02_1",
+    "who": "SERIN",
+    "text": "Gold light, third floor. Visible from the street. Duration under a minute.",
+    "note": "to herself"
+   },
+   {
+    "id": "r02_2",
+    "who": "SERIN",
+    "text": "Second incident in two years.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "r03",
+  "part": "PART 4 \u2014 The report",
+  "place": "rooftop",
+  "chars": [
+   "serin"
+  ],
+  "move": "hold",
+  "sfx": [
+   "night_wind"
+  ],
+  "clip": false,
+  "prompt": "Serin looking down at the lit window, her controlled face showing doubt for one moment.",
+  "lines": [
+   {
+    "id": "r03_1",
+    "who": "SERIN",
+    "text": "Second incident, and his file goes up. Not to Tav. Up.",
+    "note": "to herself"
+   },
+   {
+    "id": "r03_2",
+    "who": "SERIN",
+    "text": "You could write unconfirmed. You could write possible lamp fault.",
+    "note": "to herself"
+   }
+  ]
+ },
+ {
+  "id": "r04",
+  "part": "PART 4 \u2014 The report",
+  "place": "rooftop",
+  "chars": [
+   "serin"
+  ],
+  "move": "in",
+  "sfx": [
+   "night_wind"
+  ],
+  "clip": false,
+  "prompt": "Serin touching her left temple with two fingers, eyes closed.",
+  "lines": [
+   {
+    "id": "r04_1",
+    "who": "SERIN",
+    "text": "No. You write what you saw. That's the job. That's the only thing that makes the job clean.",
+    "note": "to herself"
+   }
+  ]
+ },
+ {
+  "id": "r05",
+  "part": "PART 4 \u2014 The report",
+  "place": "rooftop",
+  "chars": [
+   "serin"
+  ],
+  "move": "in",
+  "sfx": [
+   "night_wind",
+   "pen_scratch"
+  ],
+  "clip": false,
+  "prompt": "Close: Serin's pen on the notebook page, the writing not readable.",
+  "lines": [
+   {
+    "id": "r05_1",
+    "who": "SERIN",
+    "text": "Subject active. Two-fourteen.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "r06",
+  "part": "PART 4 \u2014 The report",
+  "place": "guild",
+  "chars": [],
+  "move": "in",
+  "sfx": [
+   "guild_room"
+  ],
+  "clip": false,
+  "prompt": "A quiet Guild records room at dawn: tall shelves of files, a clerk's empty desk, cold grey light.",
+  "lines": [
+   {
+    "id": "r06_1",
+    "who": "NARR",
+    "text": "In the morning, the report goes where reports go. Upward.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "r07",
+  "part": "PART 4 \u2014 The report",
+  "place": "guild",
+  "chars": [
+   "malec"
+  ],
+  "move": "in",
+  "sfx": [
+   "guild_room",
+   "paper"
+  ],
+  "clip": false,
+  "prompt": "A tall man's hand in a near-black sleeve with gold insignia at the cuff, laying a file on a tall stack of files on a dark desk; his face out of frame.",
+  "lines": [
+   {
+    "id": "r07_1",
+    "who": "NARR",
+    "text": "Director Malec Thorne reads every outer-district report himself. Nobody knows why.",
+    "note": ""
+   },
+   {
+    "id": "r07_2",
+    "who": "NARR",
+    "text": "Kairo Voss is thirteen files away.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "g01",
+  "part": "TAG",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "dawn_birds",
+   "paper"
+  ],
+  "clip": false,
+  "prompt": "Morning light, Kairo rolling up the spiral-tower drawing and pushing it under the sleeping platform beside dozens of other rolled drawings.",
+  "lines": [
+   {
+    "id": "g01_1",
+    "who": "NARR",
+    "text": "He rolls the drawing up and puts it with the others.",
+    "note": ""
+   },
+   {
+    "id": "g01_2",
+    "who": "NARR",
+    "text": "He does not look at the old ones. He has not looked at them in years.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "g02",
+  "part": "TAG",
+  "place": "room",
+  "chars": [
+   "kairo"
+  ],
+  "move": "in",
+  "sfx": [
+   "dawn_birds"
+  ],
+  "clip": false,
+  "prompt": "Close on Kairo sitting on the floor, back to the bed, looking at his clean right hand.",
+  "lines": [
+   {
+    "id": "g02_1",
+    "who": "KAIRO",
+    "text": "Third time, you get it right.",
+    "note": "quietly"
+   },
+   {
+    "id": "g02_2",
+    "who": "KAIRO",
+    "text": "What did I get wrong the first two?",
+    "note": "quietly"
+   }
+  ]
+ },
+ {
+  "id": "t02",
+  "part": "TAG",
+  "place": "endcard",
+  "chars": [],
+  "move": "hold",
+  "sfx": [
+   "title_hit"
+  ],
+  "clip": false,
+  "prompt": "ENDCARD",
+  "lines": []
+ }
+]

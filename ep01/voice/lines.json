@@ -1,0 +1,996 @@
+[
+ {
+  "id": "c02_1",
+  "text": "Every night it is the same fall.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c03_1",
+  "text": "And every night, it ends at the same place.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c04_1",
+  "text": "The wall again.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "lang": "en-us"
+ },
+ {
+  "id": "c05_1",
+  "text": "What's behind you? What are you keeping out?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "c06_1",
+  "text": "Not keeping out, Kai-ro. Keeping in.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c07_1",
+  "text": "You. You always come when it gets bad. Is it bad tonight?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "c08_1",
+  "text": "You have already made this choice. You will make it again.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c08_2",
+  "text": "The third time, you get it right.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c09_1",
+  "text": "What choice? I haven't chosen anything. I draw pictures and carry crates.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "c09_2",
+  "text": "I know. Wake up now. You are holding your breath.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c11_1",
+  "text": "Kai-ro Voss has drawn places he has never been since he was twelve.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c11_2",
+  "text": "He never remembers drawing them.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "c12_1",
+  "text": "Spiral tower. That's new.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "c12_2",
+  "text": "Nobody builds like that. Nobody's that stupid.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m01_1",
+  "text": "The outer districts of Kay-lum City are built on top of something older.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m01_2",
+  "text": "The new stone cracks. The old stone underneath never does.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m02_1",
+  "text": "The lamps are filled with light the Guild sells by the tube. When one dies here, it stays dead for months.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m03_1",
+  "text": "Kai-ro carries crates in the morning. Cash in hand. No questions.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m04_1",
+  "text": "Two? It was three yesterday.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m04_2",
+  "text": "The turnip seller said turnips were cheaper today. Kai-ro did not point out that turnips weigh the same.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m07_1",
+  "text": "Two Ashburn Lane. Ren's Clock and Repair.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m07_2",
+  "text": "Every clock on that wall tells a different time. Ren winds every one of them each morning.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m08_1",
+  "text": "You're four minutes late.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m08_2",
+  "text": "I'm not late. I never said I'd come.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m08_3",
+  "text": "You come every day at seven. Today it's four past. That's late. I don't make the rules.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m09_1",
+  "text": "You look terrible, by the way. Worse than usual. And usual is quite bad.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m09_2",
+  "text": "I slept at the desk.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m09_3",
+  "text": "Again. You know beds are designed for that, right? Flat. Soft. Very good technology.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m10_1",
+  "text": "What time is it, then?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m10_2",
+  "text": "Seven oh six.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m10_3",
+  "text": "Your watch says ten to nine.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m10_4",
+  "text": "My watch is never right. I am. Different jobs.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m11_1",
+  "text": "That one's stopped.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m11_2",
+  "text": "That one's always stopped. Twelve past three. Oldest clock I own.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m11_3",
+  "text": "So fix it. You fix everything.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m12_1",
+  "text": "Some things aren't broken, Kai-ro. They're just stopped where they mean to be.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m12_2",
+  "text": "Anyway. Bread? I bought too much bread. I always buy too much bread.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m13_1",
+  "text": "Look what I did last night. Without asking myself first.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m13_2",
+  "text": "Oh good. Another one of your weird city maps.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m13_3",
+  "text": "Spiral tower. Look at it. It goes round the wrong way.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m14_1",
+  "text": "How can a tower go round the wrong way?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m14_2",
+  "text": "I don't know. That's what makes it wrong.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m15_1",
+  "text": "You should sell them. Rich people in the inner city love art nobody understands.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m15_2",
+  "text": "I'd have to explain where I got them.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m15_3",
+  "text": "Tell them a dream. Rich people love dreams too.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m16_1",
+  "text": "Hedda tonight?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m16_2",
+  "text": "Hedda tonight.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m16_3",
+  "text": "Don't touch anything that bites.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "m16_4",
+  "text": "Everything she sells bites. That's why she pays me.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "m17_1",
+  "text": "Ren has never told anyone what happens to him when he is alone with the clocks.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m17_2",
+  "text": "For one second, all of them are right.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "m18_1",
+  "text": "Not today. Not today, please.",
+  "voice": "am_puck",
+  "speed": 0.94,
+  "lang": "en-us"
+ },
+ {
+  "id": "d01_1",
+  "text": "Behind the Ninth Ward bathhouse, two hours before sunset, the Dusk Market opens.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d01_2",
+  "text": "Nobody here asks where things come from. That is the whole point of it.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d02_1",
+  "text": "You're late, boy. I've got three pieces and a customer who thinks he's clever.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d02_2",
+  "text": "Everyone thinks they're clever, Hedda.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d02_3",
+  "text": "This one has money. That makes him dangerous and stupid at the same time.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d03_1",
+  "text": "Bare hands. He says it's from a family estate in the inner city. I say it's from a pawnbroker in the Fourth Ward.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d03_2",
+  "text": "And if you're right?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d03_3",
+  "text": "Then I pay half and we both eat tonight.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d04_1",
+  "text": "The Guild calls it Echo Sight. Objects remember. Some people can feel what they remember.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d05_1",
+  "text": "A girl. Fourth Ward. She wound it every night so she could sleep.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d05_2",
+  "text": "She sold it to buy medicine. She cried when she handed it over.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d06_1",
+  "text": "Pawnbroker. I knew it. Family estate, my left foot.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d07_1",
+  "text": "Not that one. Hedda, not that one.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d07_2",
+  "text": "What's wrong with it?",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d07_3",
+  "text": "It's old. It's very old. It's looking back at me.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d08_1",
+  "text": "It does not hurt. It never hurts.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d08_2",
+  "text": "It is like standing in two places, and only one of them has the floor.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d09_1",
+  "text": "Boy. Kai-ro. Look at me. Count the lanterns.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d09_2",
+  "text": "One. Two. Three. I'm fine. I'm here.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d09_3",
+  "text": "You're grey as a fish. Sit.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d10_1",
+  "text": "That one goes back to whoever brought it. I don't sell things that look back.",
+  "voice": "bf_emma",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d11_1",
+  "text": "Inspector Tav runs the Warden's Post on Ashburn Lane. Seven years in a job nobody expected her to last one.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d12_1",
+  "text": "Evening, Voss. You look like you've seen something.",
+  "voice": "bf_alice",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d12_2",
+  "text": "Just tired, Inspector.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d12_3",
+  "text": "Everyone is tired. Not everyone has a file.",
+  "voice": "bf_alice",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d13_1",
+  "text": "One incident in two years. Keep it at one.",
+  "voice": "bf_alice",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d13_2",
+  "text": "Three, and it's out of my hands. I'd rather it stayed in my hands.",
+  "voice": "bf_alice",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d13_3",
+  "text": "So would I.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "d13_4",
+  "text": "Good. Then we want the same thing. That's rarer than you'd think.",
+  "voice": "bf_alice",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d14_1",
+  "text": "Not everyone in the Dusk Market is off duty.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d15_1",
+  "text": "Subject used Echo Sight in public. Unlicensed. Paid work.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d15_2",
+  "text": "That's a report.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d16_1",
+  "text": "Or it's a boy reading a music box for an old woman so they can both eat.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "d16_2",
+  "text": "Write what you saw, Al-da. Not what you feel about it.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n01_1",
+  "text": "Fourteen Ashburn Lane. Third floor. Kai-ro's room sits on stone older than the city.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n01_2",
+  "text": "People who sleep in this building have very vivid dreams. Nobody talks about it.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n03_1",
+  "text": "Stop. You don't need to finish it. You never need to finish it.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n03_2",
+  "text": "I tried stopping. Eight months. The visions got worse.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n04_1",
+  "text": "Ten past two. You're still up. Of course you're still up.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n04_2",
+  "text": "How did you know I'd be up?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n04_3",
+  "text": "Because it's ten past two, and you're you.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n05_1",
+  "text": "Eat. You look like one of my clocks. Broken, and loud about it.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n05_2",
+  "text": "Your clocks aren't loud.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n05_3",
+  "text": "You haven't heard them at night. They argue.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n06_1",
+  "text": "Can I tell you something stupid?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n06_2",
+  "text": "You usually don't ask first.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n06_3",
+  "text": "Lately I lose time. Not much. A minute. Two. I look up and the clocks have moved.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n07_1",
+  "text": "Since when?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n07_2",
+  "text": "Since nothing. Forget it. Overwork. Too much bread.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n07_3",
+  "text": "Ren.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n07_4",
+  "text": "I'm fine. You're the one with the file. One of us has to be the boring one.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n08_1",
+  "text": "You'd tell me. If it was bad.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n08_2",
+  "text": "Course I would.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n09_1",
+  "text": "Kai-ro. The candle.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n09_2",
+  "text": "I see it.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n10_1",
+  "text": "That's new. That's very new. Is that new?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n10_2",
+  "text": "I can't, I can't lift my hand.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n11_1",
+  "text": "Kai-ro. Kai-ro, your hand!",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n12_1",
+  "text": "This time he does not fall. This time he is simply there.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n13_1",
+  "text": "You drew it right. Every line. You always did.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n14_1",
+  "text": "Who are you? Just tell me that. Just one straight answer.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n14_2",
+  "text": "If I told you, you would stop being safe. I have waited too long to watch you stop being safe.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n15_1",
+  "text": "Safe? They wrote me down as dangerous. I count my breaths so I don't scare people.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n15_2",
+  "text": "Nothing about this is safe.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n16_1",
+  "text": "I know. I am sorry. I am more sorry than you can carry.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n16_2",
+  "text": "Listen now. Someone is watching you tonight. Don't let her see the drawing.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n17_1",
+  "text": "Her? Who is her?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n17_2",
+  "text": "Breathe, Kai-ro. Your friend is counting for you.",
+  "voice": "bm_lewis",
+  "speed": 0.82,
+  "lang": "en-gb"
+ },
+ {
+  "id": "n18_1",
+  "text": "Breathe. Two, three, four. Breathe. Hey. Hey! There you are.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n18_2",
+  "text": "How long?",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n18_3",
+  "text": "Forty-one seconds. I counted. I always count.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n19_1",
+  "text": "Your hand was on fire, Kai-ro. Gold fire. And the paper didn't even burn.",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n19_2",
+  "text": "I know.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n19_3",
+  "text": "You know? You know?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "n20_1",
+  "text": "There's a voice. In the visions. It's been there for years.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "n20_2",
+  "text": "Tonight it said someone is watching me.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "id": "r01_1",
+  "text": "Across Ashburn Lane, someone writes his name in a Guild report.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r02_1",
+  "text": "Gold light, third floor. Visible from the street. Duration under a minute.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r02_2",
+  "text": "Second incident in two years.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r03_1",
+  "text": "Second incident, and his file goes up. Not to Tav. Up.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r03_2",
+  "text": "You could write unconfirmed. You could write possible lamp fault.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r04_1",
+  "text": "No. You write what you saw. That's the job. That's the only thing that makes the job clean.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r05_1",
+  "text": "Subject active. Two-fourteen.",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r06_1",
+  "text": "In the morning, the report goes where reports go. Upward.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r07_1",
+  "text": "Director Malec Thorne reads every outer-district report himself. Nobody knows why.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "r07_2",
+  "text": "Kai-ro Voss is thirteen files away.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "g01_1",
+  "text": "He rolls the drawing up and puts it with the others.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "g01_2",
+  "text": "He does not look at the old ones. He has not looked at them in years.",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "id": "g02_1",
+  "text": "Third time, you get it right.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "lang": "en-us"
+ },
+ {
+  "id": "g02_2",
+  "text": "What did I get wrong the first two?",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "lang": "en-us"
+ }
+]

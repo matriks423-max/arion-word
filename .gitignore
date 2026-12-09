@@ -16,3 +16,6 @@ token.json
 *credentials*.json
 test-episode/out/
 test-episode/clips/
+ep01/out/
+ep01/voice/out/
+ep01/clips/
