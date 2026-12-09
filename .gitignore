@@ -14,3 +14,5 @@ dist/
 *.key
 token.json
 *credentials*.json
+test-episode/out/
+test-episode/clips/
