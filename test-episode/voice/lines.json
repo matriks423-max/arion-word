@@ -1,0 +1,18 @@
+[
+ {"id": "n01", "text": "In the outer districts of Caelum City, the lamps stopped working years ago. Nobody came to fix them.", "voice": "bm_george", "speed": 0.92, "lang": "en-gb"},
+ {"id": "n02", "text": "On the third floor of fourteen Ashburn Lane, one light still burns.", "voice": "bm_george", "speed": 0.92, "lang": "en-gb"},
+ {"id": "n04", "text": "Kai-ro Voss draws places he has never been.", "voice": "bm_george", "speed": 0.92, "lang": "en-gb"},
+ {"id": "n05", "text": "The Resonant Guild calls that unstable.", "voice": "bm_george", "speed": 0.92, "lang": "en-gb"},
+ {"id": "r06", "text": "You're still up. Of course you're still up. It's ten past two.", "voice": "am_puck", "speed": 1.0, "lang": "en-us"},
+ {"id": "r07", "text": "Eat something. You look like one of my clocks. Broken, and loud about it.", "voice": "am_puck", "speed": 1.0, "lang": "en-us"},
+ {"id": "k08", "text": "Your clocks are never right, Ren.", "voice": "am_michael", "speed": 0.95, "lang": "en-us"},
+ {"id": "r09", "text": "This one is. Always.", "voice": "am_puck", "speed": 0.95, "lang": "en-us"},
+ {"id": "r12", "text": "Kai-ro. Kai-ro, your hand!", "voice": "am_puck", "speed": 1.05, "lang": "en-us"},
+ {"id": "v15", "text": "You drew it right. Every line.", "voice": "bm_lewis", "speed": 0.82, "lang": "en-gb"},
+ {"id": "k16", "text": "Who are you?", "voice": "am_michael", "speed": 0.95, "lang": "en-us"},
+ {"id": "v17", "text": "Someone is watching you tonight. Don't let her see the drawing.", "voice": "bm_lewis", "speed": 0.82, "lang": "en-gb"},
+ {"id": "r18", "text": "Hey. Hey! Breathe.", "voice": "am_puck", "speed": 1.0, "lang": "en-us"},
+ {"id": "n20", "text": "Across Ashburn Lane, someone writes his name in a Guild report.", "voice": "bm_george", "speed": 0.92, "lang": "en-gb"},
+ {"id": "s21", "text": "Subject active. Two fourteen.", "voice": "bf_isabella", "speed": 0.95, "lang": "en-gb"},
+ {"id": "n22", "text": "Kai-ro Voss is nineteen. He does not know what he is. Not yet.", "voice": "bm_george", "speed": 0.9, "lang": "en-gb"}
+]
