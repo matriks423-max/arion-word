@@ -1,0 +1,59 @@
+# Book 1: Ashburn Lane (private writer plan)
+
+Owner rule 2026-12-10: the story must surprise him. Never show him this file or summarise it to him.
+This is a frame, not a cage: chapters may move or change as the writing finds the story.
+
+Canon sources: `story_bible/season1_soil.json` (board the day before Ch 1), `characters.json`,
+`caelum_city.json`, `future_hooks.json`, `docs/EP01-PLAN.md`, `ep01/script.md`.
+
+## Clock of the book
+
+- Day 1 = Ch 1. Malec's stack: Kairo's old Tav file is 13 reports from the top on night 1.
+  He reads ~10 a day when the Chancellor lets him; he reaches it around Ch 10-11 (day 12-ish).
+- Dena (as Elara Marsh) collects messages every two weeks; the Unnamed One's note "He is ready now"
+  has waited 11 days on day 0, so she reads it on day 3 (Ch 2 or 3).
+- Corvel Ash plans to visit the Dusk Market "this week" (Ch 4-6).
+- Prenn and Vane are two weeks from naming the individual: they get there near the end of the book.
+
+## Chapters
+
+1. **Ashburn Lane** (Kairo; Serin; a records clerk). The fall and the wall, the Voice's three-choices line.
+   Morning market, Ren's clock wall, the 3:12 clock, ARION REMEMBERS half under a poster, the spiral tower.
+   Hedda's stall: the music box, then a stone that looks back. Tav: keep it at one. Serin off duty, left temple.
+   Night: Ren's lost minutes, gold through the ink, the Voice says someone is watching. Serin on the roof,
+   the ring, files it honestly. The report slides into a folder thirteen deep on the Director's desk.
+   Silent cameo: a silver-haired woman at the morning market, watching (Fael, 1 of 3 early cameos).
+   Hooks: 001, 002, 004, 005, 006, 017.
+2. **Thirteen Hours** (Malec; Elara Marsh; Kairo). Malec at his window, a woman in a brown coat walking away (011).
+   The 13-mark clock, never remarked (003). He is kind to a clerk. Elara Marsh collects four words.
+   Kairo: Tav comes to the lane, she has seen the copy; the count is two now.
+3. **Alda** (Serin; Kairo). Serin is told to make contact. She flips past her own personnel file (012).
+   First meeting, at Ren's shop: she says her full name; Kairo's one-beat pause, he looks away (007).
+4. **Every Word Survives** (Kairo; Hedda). Dusk Market with Ren: Vesper's sign, Kairo's small joke (008).
+   Walking home past "E. Marsh, Repairs": she does not look up, he does not look in (015).
+   A well-dressed doctor asked Hedda about her reader. Hedda lied.
+5. **Two Coins** (Ren). Ren's chapter. Lost minutes, the dream of dying at seventeen, the clocks all right.
+   He buys Harro Feld's pamphlet for the ruined-tower cover (010). He decides not to tell Kairo.
+6. **Deep Reading** (Corvel Ash; Kairo). The grey stone on Corvel's desk (009). He goes to the Dusk Market and
+   knows the resonance. Kairo half-remembers a doctor and a false name.
+7. **The Gate** (Kairo; Ren; Mirela Voss). Dawn at the Founding Gate. The tone. Ren pauses mid-step (013).
+   Mirela reading a third of an inscription. The same surname means nothing yet. Fael cameo 2.
+8. **Not Yet** (Kairo; the Voice). Real danger: a field operative of Vane's. The Voice's third appearance:
+   it starts a sentence, stops, "Not yet" (014). Serin's choice between the report and the boy.
+9. **What Could Not Burn** (Serin; Tobias Greel). Serin takes a rubbing of her ring's inscription to a scholar
+   who translates old scripts. Tobias says the documents were "the only things the Veilkeepers couldn't burn" (016).
+   He cannot read the ring either. He is more interested in it than he lets her see.
+10. **Morning Market** (Kairo; Fael seen, never named). Fael cameo 3, "watching" (018). Malec has ten files left.
+    Mortality rule applies from here: somebody who matters can be lost.
+11. **Report 109** (Malec). He reads Tav's two-year-old report. Close, not precise. Secondary category.
+    He assigns Serin a specific observation. Thirteen files, then none.
+12. **Hunted** (all). The net closes on Ashburn Lane. Book 2 starts with Kairo running.
+
+## Voice rules (every chapter)
+
+- Close third, past tense, one POV per section, section breaks with a centred `*`.
+- No em dashes. No "not X, it was Y". No named emotions at peaks; behaviour only this person would show.
+- Kairo: dry, short, jokes that guard. Ren: fast, too many words, times to the minute.
+  Serin: report language aloud, warmer inside. The Voice: full careful sentences, never cryptic for show.
+- Scenes end on action, image or a line of dialogue. No summary paragraph at a chapter end.
+- Pipeline per chapter: write, canon check, stop-slop checks, humanizer pass, pictures, build.
