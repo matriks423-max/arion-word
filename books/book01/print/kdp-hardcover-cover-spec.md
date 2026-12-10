@@ -27,3 +27,5 @@ Height: wrap 0.591 + 8.736 + wrap 0.591 = 9.917.
 
 Rules: one PDF, 300 dpi, back + spine + front as one image, file <= 40 MB.
 Interior is now 152 pages (12 plates, 2026-12-10): use the 152 row. Layout: wrap 0.591 | back 5.697 | spine 0.569 | front 5.697 | wrap 0.591 = 13.145. Re-check the KDP calculator for 152 before cover.pdf.
+
+Owner OK on cover (cover-preview.png, f708331): 2026-12-10.
