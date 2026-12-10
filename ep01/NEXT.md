@@ -4,3 +4,11 @@
 - Voices: python el_voice.py [--force]; old Kokoro takes kept in voice/kokoro/ (not in git).
 - mux (Windows ffmpeg): ffmpeg -i out/video.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest out/ep01.mp4
 - check: g01 ink hand reads as Kairo's LEFT (dark, hard to tell); redraw only if owner sees it.
+- 12-10 owner round 2 ("effects disturbing", "clock line vs picture", "story a bit rugged", "voices a bit robotic", "animate key moments"):
+  - effects ~half (ambience .14, hits .28, ducked under speech); m17 new picture, all clocks one time.
+  - story: m05 NARR explains Kairo's Guild file (one incident, three = evaluation) before Tav/Serin use it; d01 line matches its sunset picture.
+  - pacing: shots of one scene flow (lead .2 / tail .35), new place = .35 s dip through black.
+  - voices: eleven_v3 + [emotion] tags from script stage notes (A/B test voice/ab_sample.py: v3 widest pitch range); v2 takes in voice/v2/.
+  - motion: 12 Canva H3 Max clips in clips/ (c02 c03 c06 c10 m01 m03 m17 d01 d07 d11 d14 g01) + test-episode clipA/B (n10, n13). Silent, 1344x768, cropped to 16:9.
+  - known: c10 clip relights the guttered candle; d14 still + clip show Serin's hair up (script says loose) - both from approved stills, fix only if owner sees it.
+  - clips/ not in git (200 MB); Canva video ids: c02 VAHdW7mHe-c c03 VAHdW6jjJGA c06 VAHdWzCVLrw c10 VAHdWxChpH0 m01 VAHdW7GukiA m03 VAHdWzEFFjA m17 VAHdW42AuCo d01 VAHdW-OWCYU d07 VAHdW9kXquQ d11 VAHdW_iMexA d14 VAHdW3oRiCQ g01 VAHdW7qbH00. v4 render 10.8 min, -14.6 LUFS, peak -1.8, phone 28.3 MB; stt_check: 144/144 lines say their words.

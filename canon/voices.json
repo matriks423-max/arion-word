@@ -1,12 +1,8 @@
 {
- "_note": "Fixed ElevenLabs cast for ALL Arion World episodes (owner 2026-12-10: same voice per character forever, clear and easy to follow). Keys = speaker codes used in episode scripts. Change a voice only with owner OK. Picked 2026-12-10 by ElevenLabs library usage (owner trusts our pick); library voices are added to the account as 'AW <name>'.",
- "model_id": "eleven_multilingual_v2",
+ "_note": "Fixed ElevenLabs cast for ALL Arion World episodes (owner 2026-12-10: same voice per character forever, clear and easy to follow). Keys = speaker codes used in episode scripts. Change a voice only with owner OK. Picked 2026-12-10 by ElevenLabs library usage (owner trusts our pick); library voices are added to the account as 'AW <name>'. 12-10 model -> eleven_v3 with [emotion] tags from script stage notes (owner: v2 sounded a bit robotic; v3 had the widest pitch range in the A/B test); v3 takes stability 0.0/0.5/1.0 only.",
+ "model_id": "eleven_v3",
  "settings": {
-  "stability": 0.7,
-  "similarity_boost": 0.8,
-  "style": 0.0,
-  "use_speaker_boost": true,
-  "speed": 0.95
+  "stability": 0.5
  },
  "cast": {
   "NARR": {

@@ -45,7 +45,9 @@ def main():
     dp = os.path.join(out, "dur.json")
     dur = json.load(open(dp)) if os.path.exists(dp) else {}
     for l in todo:
-        pcm = tts(key, who[l["id"]], l["text"])
+        note = l.get("note", "").replace("to himself", "quietly").replace("to herself", "quietly").replace("a beat too late", "hesitates")
+        text = f"[{note}] {l['text']}" if note and VOICES["model_id"].startswith("eleven_v3") else l["text"]  # v3 acts on [tags]
+        pcm = tts(key, who[l["id"]], text)
         with wave.open(os.path.join(out, l["id"] + ".wav"), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
         open(os.path.join(out, l["id"] + ".el"), "w").close()  # marks an ElevenLabs take (resume safe)

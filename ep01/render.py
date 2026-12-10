@@ -48,19 +48,19 @@ def source(s):
     return os.path.join(ROOT, PLACE_PLATE[s["place"]]), True
 
 
-def seg_still(src, sec, move, out):
+def seg_still(src, sec, move, out, fx=""):
     n = int(round(sec * FPS))
     z = {"in": f"1+0.10*on/{n}", "out": f"1.10-0.10*on/{n}", "up": "1.10", "down": "1.10", "hold": f"1+0.03*on/{n}"}.get(move, "1.08")
     x = {"left": f"(iw-iw/zoom)*(1-on/{n})", "right": f"(iw-iw/zoom)*on/{n}"}.get(move, "(iw-iw/zoom)/2")
     y = {"up": f"(ih-ih/zoom)*(1-on/{n})", "down": f"(ih-ih/zoom)*on/{n}"}.get(move, "(ih-ih/zoom)/2")
-    vf = (f"scale=3840:2160:flags=lanczos,zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps={FPS},format=yuv420p")
+    vf = (f"scale=3840:2160:flags=lanczos,zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps={FPS}{fx},format=yuv420p")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", src, "-vf", vf, "-frames:v", str(n),
                     "-c:v", "libx264", "-crf", "17", "-preset", "medium", out], check=True)
 
 
-def seg_clip(src, sec, out):
+def seg_clip(src, sec, out, fx=""):
     n = int(round(sec * FPS))
-    vf = f"{GRADE.get(os.path.basename(src), '')}scale={W}:{H}:flags=lanczos,fps={FPS},tpad=stop_mode=clone:stop_duration=8,format=yuv420p"
+    vf = f"{GRADE.get(os.path.basename(src), '')}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration=8{fx},format=yuv420p"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", vf, "-frames:v", str(n),
                     "-c:v", "libx264", "-crf", "17", "-preset", "medium", out], check=True)
 
@@ -106,18 +106,23 @@ def srt_time(t):
 def main():
     shots = json.load(open(os.path.join(ROOT, "shots.json"), encoding="utf-8"))
     segs, t, cues, hits, amb, parts, standins = [], 0.0, [], [], [], [], []
-    for s in shots:
+    for i, s in enumerate(shots):
         src, stand = source(s)
+        # owner 12-10 "rugged": one conversation flows across its shots (short gaps), a new place dips through black
+        new_in = i == 0 or shots[i - 1]["place"] != s["place"]
+        new_out = i == len(shots) - 1 or shots[i + 1]["place"] != s["place"]
+        lead, tail = (LEAD if new_in else .2), (TAIL if new_out else .35)
         if stand: standins.append(s["id"])
         is_clip = src.endswith(".mp4")
-        sec = LEAD + sum(DUR[l["id"]] for l in s["lines"]) + GAP * max(0, len(s["lines"]) - 1) + TAIL if s["lines"] else 0
+        sec = lead + sum(DUR[l["id"]] for l in s["lines"]) + GAP * max(0, len(s["lines"]) - 1) + tail if s["lines"] else 0
         sec = round(max(sec, CLIP_SEC if is_clip else MIN_SEC) * FPS) / FPS
         out = os.path.join(OUT, "seg", f"{s['id']}.mp4")
-        key = f"{src}|{sec}|{s['move']}"
+        fx = (",fade=t=in:st=0:d=0.35" if new_in else "") + (f",fade=t=out:st={sec - .35:.3f}:d=0.35" if new_out else "")
+        key = f"{src}|{sec}|{s['move']}|{fx}"
         stamp = out + ".key"
         if not (os.path.exists(out) and os.path.exists(stamp) and open(stamp).read() == key):
-            (seg_clip(src, sec, out) if is_clip else seg_still(src, sec, s["move"], out)); open(stamp, "w").write(key)
-        lt = t + LEAD
+            (seg_clip(src, sec, out, fx) if is_clip else seg_still(src, sec, s["move"], out, fx)); open(stamp, "w").write(key)
+        lt = t + lead
         for l in s["lines"]:
             cues.append((lt, l["id"], l["who"], l["text"])); lt += DUR[l["id"]] + GAP
         for tag in s["sfx"]:

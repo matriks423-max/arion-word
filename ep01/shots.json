@@ -142,7 +142,7 @@
     "id": "c07_1",
     "who": "KAIRO",
     "text": "You. You always come when it gets bad. Is it bad tonight?",
-    "note": ""
+    "note": "scared"
    }
   ]
  },
@@ -192,7 +192,7 @@
     "id": "c09_1",
     "who": "KAIRO",
     "text": "What choice? I haven't chosen anything. I draw pictures and carry crates.",
-    "note": ""
+    "note": "confused, angry"
    },
    {
     "id": "c09_2",
@@ -400,7 +400,20 @@
   ],
   "clip": false,
   "prompt": "Kairo walking down Ashburn Lane with his hands in his jacket pockets, sketchbook under his arm, past a dark lamp patch.",
-  "lines": []
+  "lines": [
+   {
+    "id": "m05_1",
+    "who": "NARR",
+    "text": "Two years ago, the Guild opened a file on him. Uncontrolled resonance. One incident.",
+    "note": ""
+   },
+   {
+    "id": "m05_2",
+    "who": "NARR",
+    "text": "Three incidents, and they take you in for evaluation. Kairo has been very careful to stay at one.",
+    "note": ""
+   }
+  ]
  },
  {
   "id": "m06",
@@ -495,7 +508,7 @@
     "id": "m09_1",
     "who": "REN",
     "text": "You look terrible, by the way. Worse than usual. And usual is quite bad.",
-    "note": ""
+    "note": "teasing"
    },
    {
     "id": "m09_2",
@@ -816,7 +829,7 @@
    {
     "id": "d01_1",
     "who": "NARR",
-    "text": "Behind the Ninth Ward bathhouse, two hours before sunset, the Dusk Market opens.",
+    "text": "That evening, behind the Ninth Ward bathhouse, the Dusk Market opens as the sun goes down.",
     "note": ""
    },
    {
@@ -999,7 +1012,7 @@
     "id": "d07_3",
     "who": "KAIRO",
     "text": "It's old. It's very old. It's looking back at me.",
-    "note": ""
+    "note": "shaken"
    }
   ]
  },
@@ -1050,7 +1063,7 @@
     "id": "d09_1",
     "who": "HEDDA",
     "text": "Boy. Kairo. Look at me. Count the lanterns.",
-    "note": ""
+    "note": "urgent"
    },
    {
     "id": "d09_2",
@@ -1553,13 +1566,13 @@
     "id": "n10_1",
     "who": "REN",
     "text": "That's new. That's very new. Is that new?",
-    "note": ""
+    "note": "panicking"
    },
    {
     "id": "n10_2",
     "who": "KAIRO",
     "text": "I can't, I can't lift my hand.",
-    "note": ""
+    "note": "straining"
    }
   ]
  },
@@ -1581,7 +1594,7 @@
     "id": "n11_1",
     "who": "REN",
     "text": "Kairo. Kairo, your hand!",
-    "note": ""
+    "note": "shouting"
    }
   ]
  },
@@ -1648,7 +1661,7 @@
     "id": "n14_1",
     "who": "KAIRO",
     "text": "Who are you? Just tell me that. Just one straight answer.",
-    "note": ""
+    "note": "pleading"
    },
    {
     "id": "n14_2",
@@ -1676,7 +1689,7 @@
     "id": "n15_1",
     "who": "KAIRO",
     "text": "Safe? They wrote me down as dangerous. I count my breaths so I don't scare people.",
-    "note": ""
+    "note": "angry, close to tears"
    },
    {
     "id": "n15_2",
@@ -1704,7 +1717,7 @@
     "id": "n16_1",
     "who": "VOICE",
     "text": "I know. I am sorry. I am more sorry than you can carry.",
-    "note": ""
+    "note": "gently"
    },
    {
     "id": "n16_2",
@@ -1762,7 +1775,7 @@
     "id": "n18_1",
     "who": "REN",
     "text": "Breathe. Two, three, four. Breathe. Hey. Hey! There you are.",
-    "note": ""
+    "note": "relieved, out of breath"
    },
    {
     "id": "n18_2",
@@ -1796,7 +1809,7 @@
     "id": "n19_1",
     "who": "REN",
     "text": "Your hand was on fire, Kairo. Gold fire. And the paper didn't even burn.",
-    "note": ""
+    "note": "frightened"
    },
    {
     "id": "n19_2",

@@ -33,7 +33,7 @@ VOICE: Not keeping out, Kairo. Keeping in.
 
 @c07 place=void chars=kairo move=hold sfx=voice_shimmer
 > Kairo turning his head over his shoulder, eyes wide, gold light on his face.
-KAIRO: You. You always come when it gets bad. Is it bad tonight?
+KAIRO: (scared) You. You always come when it gets bad. Is it bad tonight?
 
 @c08 place=void chars=voice move=in sfx=voice_shimmer
 > The Voice closer, its outline flickering, fragments of light drifting off its shoulders.
@@ -42,7 +42,7 @@ VOICE: The third time, you get it right.
 
 @c09 place=void chars=kairo move=in sfx=wall_hum
 > Close on Kairo's face, confused, angry, scared.
-KAIRO: What choice? I haven't chosen anything. I draw pictures and carry crates.
+KAIRO: (confused, angry) What choice? I haven't chosen anything. I draw pictures and carry crates.
 VOICE: I know. Wake up now. You are holding your breath.
 
 @c10 place=room chars=kairo move=hold sfx=snap_silence,gasp
@@ -83,6 +83,8 @@ NARR: The turnip seller said turnips were cheaper today. Kairo did not point out
 
 @m05 place=lane chars=kairo move=right sfx=city_hum,footsteps
 > Kairo walking down Ashburn Lane with his hands in his jacket pockets, sketchbook under his arm, past a dark lamp patch.
+NARR: Two years ago, the Guild opened a file on him. Uncontrolled resonance. One incident.
+NARR: Three incidents, and they take you in for evaluation. Kairo has been very careful to stay at one.
 
 @m06 place=shop chars= move=in sfx=clock_wall
 > Exterior of a narrow corner shopfront, a hand-painted sign with a clock and a spanner, on the stone wall beside it faded painted words ARION REMEMBERS half covered by a poster.
@@ -100,7 +102,7 @@ REN: You come every day at seven. Today it's four past. That's late. I don't mak
 
 @m09 place=shop chars=kairo,ren move=hold sfx=clock_wall
 > Kairo leaning on the counter, Ren grinning up at him with the loupe still in one eye.
-REN: You look terrible, by the way. Worse than usual. And usual is quite bad.
+REN: (teasing) You look terrible, by the way. Worse than usual. And usual is quite bad.
 KAIRO: I slept at the desk.
 REN: Again. You know beds are designed for that, right? Flat. Soft. Very good technology.
 
@@ -159,7 +161,7 @@ REN: (quietly) Not today. Not today, please.
 
 @d01 place=dusk chars= move=right sfx=dusk_crowd
 > The Dusk Market at sunset: three narrow alleys behind a bathhouse, lanterns being lit, stalls of food, tools, cloth, steam, crowds.
-NARR: Behind the Ninth Ward bathhouse, two hours before sunset, the Dusk Market opens.
+NARR: That evening, behind the Ninth Ward bathhouse, the Dusk Market opens as the sun goes down.
 NARR: Nobody here asks where things come from. That is the whole point of it.
 
 @d02 place=dusk chars=hedda move=in sfx=dusk_crowd
@@ -191,7 +193,7 @@ HEDDA: Pawnbroker. I knew it. Family estate, my left foot.
 > Kairo touching a second object, a small grey carved stone; he flinches back, the world behind him splitting into two cities overlaid.
 KAIRO: Not that one. Hedda, not that one.
 HEDDA: What's wrong with it?
-KAIRO: It's old. It's very old. It's looking back at me.
+KAIRO: (shaken) It's old. It's very old. It's looking back at me.
 
 @d08 place=dusk chars=kairo move=in sfx=double_world clip
 > Kairo standing in the market while the market dissolves into another city: tall smooth dark stone buildings, a spiral tower on the horizon, the two places overlapping like double exposure.
@@ -200,7 +202,7 @@ NARR: It is like standing in two places, and only one of them has the floor.
 
 @d09 place=dusk chars=kairo move=hold sfx=dusk_crowd,breath
 > Kairo gripping the edge of the stall with both hands, head down, breathing slowly, sweat on his forehead.
-HEDDA: Boy. Kairo. Look at me. Count the lanterns.
+HEDDA: (urgent) Boy. Kairo. Look at me. Count the lanterns.
 KAIRO: One. Two. Three. I'm fine. I'm here.
 HEDDA: You're grey as a fish. Sit.
 
@@ -291,12 +293,12 @@ KAIRO: I see it.
 
 @n10 place=room chars=kairo move=in sfx=gold_rise clip
 > Kairo's right hand flat on the drawing, gold light spreading out from under his fingers along every ink line of the spiral-tower city.
-REN: That's new. That's very new. Is that new?
-KAIRO: I can't, I can't lift my hand.
+REN: (panicking) That's new. That's very new. Is that new?
+KAIRO: (straining) I can't, I can't lift my hand.
 
 @n11 place=room chars=ren move=out sfx=gold_rise
 > Ren stepping back against the wall, gold light on his face, scared, reaching toward Kairo and stopping.
-REN: Kairo. Kairo, your hand!
+REN: (shouting) Kairo. Kairo, your hand!
 
 @n12 place=void chars=kairo move=in sfx=whiteout,void_wind
 > Whiteout into the void: Kairo standing alone and small on the stone platform among floating ruins.
@@ -308,17 +310,17 @@ VOICE: You drew it right. Every line. You always did.
 
 @n14 place=void chars=kairo move=in sfx=void_wind
 > Kairo reaching out toward the Voice, open hand, gold fragments drifting between them.
-KAIRO: Who are you? Just tell me that. Just one straight answer.
+KAIRO: (pleading) Who are you? Just tell me that. Just one straight answer.
 VOICE: If I told you, you would stop being safe. I have waited too long to watch you stop being safe.
 
 @n15 place=void chars=kairo move=hold sfx=void_wind
 > Kairo with his hand still out, angry tears in his eyes, the void glowing behind him.
-KAIRO: Safe? They wrote me down as dangerous. I count my breaths so I don't scare people.
+KAIRO: (angry, close to tears) Safe? They wrote me down as dangerous. I count my breaths so I don't scare people.
 KAIRO: Nothing about this is safe.
 
 @n16 place=void chars=voice move=in sfx=voice_shimmer
 > The Voice very close, its dark faceless head tilted toward Kairo like someone listening to a child.
-VOICE: I know. I am sorry. I am more sorry than you can carry.
+VOICE: (gently) I know. I am sorry. I am more sorry than you can carry.
 VOICE: Listen now. Someone is watching you tonight. Don't let her see the drawing.
 
 @n17 place=void chars=kairo move=in sfx=void_wind
@@ -328,13 +330,13 @@ VOICE: Breathe, Kairo. Your friend is counting for you.
 
 @n18 place=room chars=kairo,ren move=hold sfx=snap_silence,gasp
 > Snap back: Kairo on the floor of his room, Ren kneeling beside him holding his shoulders, the candle out, moonlight.
-REN: Breathe. Two, three, four. Breathe. Hey. Hey! There you are.
+REN: (relieved, out of breath) Breathe. Two, three, four. Breathe. Hey. Hey! There you are.
 KAIRO: How long?
 REN: Forty-one seconds. I counted. I always count.
 
 @n19 place=room chars=ren move=in sfx=night_hum
 > Close on Ren's face, frightened and trying to hide it, sweat on his forehead.
-REN: Your hand was on fire, Kairo. Gold fire. And the paper didn't even burn.
+REN: (frightened) Your hand was on fire, Kairo. Gold fire. And the paper didn't even burn.
 KAIRO: I know.
 REN: You know? You know?
 

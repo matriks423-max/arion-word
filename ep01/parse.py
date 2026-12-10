@@ -50,7 +50,7 @@ def main():
                 t = re.sub(a, b, t)
             if "whisper" in l["note"] or "quietly" in l["note"]:
                 sp = round(sp * 0.94, 2)
-            lines.append({"id": l["id"], "text": t, "voice": v, "speed": sp, "lang": lang})
+            lines.append({"id": l["id"], "text": t, "voice": v, "speed": sp, "lang": lang, "note": l["note"]})
     os.makedirs(os.path.join(HERE, "voice"), exist_ok=True)
     json.dump(lines, open(os.path.join(HERE, "voice/lines.json"), "w", encoding="utf-8"), indent=1)
     words = sum(len(l["text"].split()) for l in lines)
