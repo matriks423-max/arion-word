@@ -4,6 +4,12 @@ Owner 2026-12-10: everything in the books (buildings, people, clothes, food, pic
 The look is the **old Baltic**: a Hanseatic trade city on a cold sea, roughly 1600s in feel (no guns or steam in this world), as if Riga, Tallinn and Gdańsk had grown on top of something much older.
 If a detail is not in this file, pick the plainest thing a Baltic town of that age would have. Never mix in Japanese, Mediterranean, Victorian-London or modern details.
 
+## 0. One fixed style per era (owner 2026-12-10)
+
+- This file is the style for **Era 1** (Book 1 and on, Caelum now). It is fixed: nothing in it drifts chapter to chapter.
+- When the story moves to a new time (a jump into the future, a flashback age) or a new land, write a new fixed style file FIRST, `books/STYLE-<era>.md`, with all the same sections (buildings, light, food, materials, money, clothes, names, character sheets with their new age and wear, picture prompt), before any chapter or picture of that era. Then follow it as strictly as this one.
+- Each chapter's plan line names its era file. Things that carry across eras (Founding Age stone, the Voice, faces) are copied into the new file, aged as the story requires.
+
 ## 1. The city (Caelum)
 
 - **Inner city**: red-brick Gothic (Hanseatic brick Gothic). Stepped and pointed gables facing the street, tall narrow merchant houses three to five windows wide, hoist beams under the top gable, green copper spires, a cathedral-scale Guild hall. Clean streets and working lamps.
