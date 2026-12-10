@@ -49,13 +49,15 @@ If a detail is not in this file, pick the plainest thing a Baltic town of that a
 - **Elara Marsh** (really Dena Croft): 44, plain and neat, brown wool coat, hair under a linen cap, a seamstress's basket.
 - **The Voice**: never a face. Gold light around a dark shape.
 
-## 6. Pictures
+## 6. Pictures (owner 2026-12-10: "Art work still needs to be close to anime")
 
-- **Inside the book (black-and-white print)**: one picture at the start of each chapter, black ink only, pen-and-ink with cross-hatching, like an old engraved book plate. White background, no grey wash, no color, no text in the picture. Landscape 3:2, the subject whole (no cut heads, roofs, spires).
-- **Cover (color)**: the same ink drawing style with a muted wash: dark river blue, brick red and one amber-gold accent (resonance). Title and pen name set as text by us, never drawn by the image model.
-- **Prompt template** (Canva generate-image), always in this order:
-  `Pen-and-ink illustration, black ink on white, fine cross-hatching, old engraved book plate style, no color, no grey wash, no text.` + scene + place words from section 1 + character sheet from section 5 + `Old Hanseatic Baltic town, 1600s.`
-- Before a picture goes into the book: look at it at full size. Check the brick/timber/tile look, that nothing modern or Japanese crept in, that faces match section 5, and that it prints in black and white. Redo it if any check fails.
+- **Look**: anime / manga illustration. Clean confident line art, anime faces and eyes, expressive poses, the old Baltic world of sections 1-3 drawn in that style (brick gables, timber houses, fog, river). Never a Japanese setting: no pagodas, kimonos, shoji, torii, katana.
+- **Every chapter gets art.** Print: at least one plate per chapter, at the chapter start. Phone pages: the same plates (more may be added).
+- **Inside the print book (black-and-white)**: black-and-white manga line art with screentone shading, white background, no color, no text in the picture. Landscape 3:2, the subject whole (no cut heads, roofs, spires).
+- **Phone pages and cover (color)**: the same anime style in color; palette dark river blue, brick red, fog grey, one amber-gold accent (resonance). Cover title and pen name set as text by us, never drawn by the image model.
+- **Prompt template** (Canva generate-image), in this order:
+  `Anime manga illustration, black-and-white line art with screentone shading, clean ink lines, no color, no text.` (color version: `Anime illustration, detailed background, soft painterly anime colors, no text.`) + scene + place words from section 1 + character sheet from section 5 + `Old Hanseatic Baltic town, 1600s, Northern European architecture.`
+- Before a picture goes into the book: look at it at full size. Check the brick/timber/tile look, that nothing modern or Japanese crept in, that faces match section 5, and (print) that it reads in black and white. Redo it if any check fails.
 - Every picture is AI-made: the book says so on the copyright page, and the KDP form says so.
 
 ## 7. Prose
