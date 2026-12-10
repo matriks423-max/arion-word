@@ -21,6 +21,7 @@ CSS = f"""
 @page :right {{ margin-left: 0.75in; margin-right: 0.55in; }}
 @page front {{ @bottom-center {{ content: none; }} }}
 @page opener {{ @bottom-center {{ content: none; }} }}
+@page :blank {{ @bottom-center {{ content: none; }} }}
 html {{ font: 11pt/1.42 Gar; hyphens: auto; }}
 body {{ margin: 0; }}
 .front {{ page: front; break-after: page; text-align: center; }}
