@@ -42,6 +42,8 @@ h1 + p, .br + p, figure + p {{ text-indent: 0; }}
 .br {{ text-align: center; margin: .9em 0; text-indent: 0; }}
 figure {{ margin: 1em 0; text-align: center; break-inside: avoid; }}
 figure img {{ width: 100%; }}
+section h1 {{ margin-top: .6in; }}
+.plate {{ margin: 0 0 .3in; }}
 """
 
 
@@ -65,6 +67,9 @@ def chapter(src, i):
         if b.startswith("# "):
             title = re.sub(r"^Chapter \d+:\s*", "", b[2:])
             out.append(f'<h1><span class="n">Chapter {NUM[i]}</span><span class="t">{inline(title)}</span></h1>')
+            plate = os.path.join(os.path.dirname(src), "plates", os.path.basename(src)[:-3] + ".png")
+            if os.path.exists(plate):  # made by books/art.py from plates.txt
+                out.append(f'<figure class="plate"><img src="file://{plate}"></figure>')
         elif b == "*":
             out.append('<p class="br">*</p>')
         elif m := re.fullmatch(r"\[\[plate (.+)\]\]", b):
