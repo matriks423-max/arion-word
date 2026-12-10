@@ -46,7 +46,7 @@ If a detail is not in this file, pick the plainest thing a Baltic town of that a
 - **Malec Thorne**: 58, tall and broad, short silver-white hair, pale grey eyes, weathered face; near-black broadcloth coat, small gold Guild pin, hands behind his back.
 - **Hedda**: old, small, many shawls, sharp eyes, knitted fingerless mittens.
 - **Tav**: middle-aged, solid, grey Warden coat worn soft, short greying hair.
-- **Elara Marsh**: about 30, plain and neat, brown wool coat, hair under a linen cap, a seamstress's basket.
+- **Elara Marsh** (really Dena Croft): 44, plain and neat, brown wool coat, hair under a linen cap, a seamstress's basket.
 - **The Voice**: never a face. Gold light around a dark shape.
 
 ## 6. Pictures
