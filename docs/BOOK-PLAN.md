@@ -43,13 +43,13 @@ The Episode 1 video is paused as it is (commit b94ede7); its script and ~20 pict
 | 15 What Could Not Burn | 169-180 | 016 (Ch 180) | Fael, the Unnamed One, kept the three documents for 847 years and placed them where they would be found. |
 | 16 The Third Time | 181-200 | 005 + 018 (Ch 200) | The same choice, the third time, across three timelines. Fael's watch ends. The ending is earned. |
 
-Books 3 and later are a frame, not fixed plot: each book gets its own chapter plan (owner OK) before it is written,
+Books 3 and later are a frame, not fixed plot: each book gets its own chapter plan before it is written,
 and earlier books can move a payoff by a chapter or two if the story needs it.
 
 ## How each book is made
 
 1. **Chapter plan** for the book (one paragraph per chapter: whose chapter, place, what changes, which hooks).
-   Owner OK.
+   **No owner OK** (owner 2026-12-10: the story must surprise him too). Plans stay in the repo; he reads finished chapters only.
 2. **Write** the chapters in order. Each chapter is checked against canon (`canon/`, `story_bible/`) for
    positions, who knows what, and hooks. The engine's critic panel can do this check.
 3. **Pictures** for each chapter: 3-6 key moments, drawn from the sheets.
@@ -62,5 +62,4 @@ and earlier books can move a payoff by a chapter or two if the story needs it.
 
 ## Open (owner)
 
-- Book 1 chapter plan (next step), then GO to write.
 - Where the books go out (free on the site, Kindle/KDP, Wattpad/Royal Road style weekly chapters). Not needed yet.
