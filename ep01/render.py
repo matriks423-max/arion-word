@@ -141,9 +141,9 @@ def main():
         return cache[tag]
     for st, sec, tag in amb:  # tile on absolute time so a tag running over several shots stays one seamless loop
         loop = snd(tag); i0, i1 = int(st * SR), int((st + sec) * SR)
-        idx = np.arange(i0, i1) % len(loop); place(fx, fades(loop[idx].copy(), .35), st, .32)
+        idx = np.arange(i0, i1) % len(loop); place(fx, fades(loop[idx].copy(), .35), st, .14)  # owner 12-10: effects were disturbing
     for st, sec, tag in hits:
-        place(fx, snd(tag), st + .12, .55)
+        place(fx, snd(tag), st + .12, .28)
     # music: one cue per part, faded at part edges
     runs = []
     for st, sec, cue in parts:
@@ -156,7 +156,7 @@ def main():
     env = smooth(np.abs(voice), SR // 10)
     duck = 1 - .55 * np.clip(env / .02, 0, 1)
     duck = smooth(duck, SR // 4)
-    mix = voice + fx * (.6 + .4 * duck) + mus * duck
+    mix = voice + fx * (.25 + .75 * duck) + mus * duck
     raw = os.path.join(OUT, "mix-raw.wav")
     with wave.open(raw, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
