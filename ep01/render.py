@@ -2,6 +2,7 @@
 Run: python render.py   (Windows python with Pillow + numpy, ffmpeg on PATH)
 Out: out/video.mp4 + out/mix.wav + out/ep01.srt; then mux.sh in WSL adds the sound.
 A shot with no picture yet gets a STAND-IN (its place plate) and is listed at the end: never silent."""
+import re
 import json, os, subprocess, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -40,7 +41,8 @@ def source(s):
     sid = s["id"]
     if sid == "t01": return card("TITLE"), False
     if sid == "t02": return card("ENDCARD"), False
-    if sid in REFS["reuse"]: return os.path.join(ROOT, REFS["reuse"][sid]), False
+    if sid in REFS["reuse"] and os.path.exists(os.path.join(ROOT, REFS["reuse"][sid])):
+        return os.path.join(ROOT, REFS["reuse"][sid]), False
     for p in (f"clips/{sid}.mp4", f"shots/{sid}.png"):
         if os.path.exists(os.path.join(ROOT, p)): return os.path.join(ROOT, p), False
     return os.path.join(ROOT, PLACE_PLATE[s["place"]]), True
@@ -91,6 +93,12 @@ def fades(a, f):
     return a
 
 
+def smooth(a, n):
+    """Moving average via cumsum: O(N). np.convolve with a long kernel is O(N*n) and hung on 20 min of audio."""
+    c = np.cumsum(np.concatenate([[0.0], np.pad(a, (n // 2, n - 1 - n // 2))]))
+    return ((c[n:] - c[:-n]) / n).astype(np.float32)
+
+
 def srt_time(t):
     ms = int(round(t * 1000)); return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
@@ -135,7 +143,7 @@ def main():
         loop = snd(tag); i0, i1 = int(st * SR), int((st + sec) * SR)
         idx = np.arange(i0, i1) % len(loop); place(fx, fades(loop[idx].copy(), .35), st, .32)
     for st, sec, tag in hits:
-        place(fx, snd(tag), st + .12, .7)
+        place(fx, snd(tag), st + .12, .55)
     # music: one cue per part, faded at part edges
     runs = []
     for st, sec, cue in parts:
@@ -145,16 +153,23 @@ def main():
         loop = read_any(os.path.join(ROOT, "music", f"{cue}.wav"))
         idx = np.arange(int(sec * SR)) % len(loop); place(mus, fades(loop[idx].copy(), 2.0), st, .22)
     # duck music + ambience under dialogue
-    env = np.convolve(np.abs(voice), np.ones(SR // 10) / (SR // 10), "same")
+    env = smooth(np.abs(voice), SR // 10)
     duck = 1 - .55 * np.clip(env / .02, 0, 1)
-    duck = np.convolve(duck, np.ones(SR // 4) / (SR // 4), "same")
+    duck = smooth(duck, SR // 4)
     mix = voice + fx * (.6 + .4 * duck) + mus * duck
     raw = os.path.join(OUT, "mix-raw.wav")
     with wave.open(raw, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
+    comp = os.path.join(OUT, "mix-comp.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af",
-                    "acompressor=threshold=-22dB:ratio=3:attack=5:release=90:makeup=2,alimiter=limit=0.6:level=false",
+                    "acompressor=threshold=-22dB:ratio=3:attack=5:release=90:makeup=2", comp], check=True)
+    # gain to ~-14 LUFS, then limit at 4x oversampling so true peaks stay under -2 dB (mux.sh wants <= -1.2)
+    meas = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", comp, "-af", "ebur128", "-f", "null", "-"],
+                          capture_output=True, text=True).stderr
+    loud = float(re.findall(r"^\s+I:\s+(-?[\d.]+) LUFS", meas, re.M)[-1])
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", comp, "-af",
+                    f"volume={-13.6 - loud:.2f}dB,aresample=192000,alimiter=limit=0.7:level=false:attack=1:release=50,aresample=48000",
                     os.path.join(OUT, "mix.wav")], check=True)
     with open(os.path.join(OUT, "ep01.srt"), "w", encoding="utf-8") as f:
         for k, (at, lid, who, text) in enumerate(cues, 1):
