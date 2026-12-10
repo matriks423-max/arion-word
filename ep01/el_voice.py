@@ -1,4 +1,4 @@
-"""Episode voices with ElevenLabs (owner 2026-12-10: "finish the video using canva and eleven labs").
+"""Episode voices with ElevenLabs (owner 2026-12-10). Cast + settings come ONLY from canon/voices.json.
 
 usage: python el_voice.py [--only id,id] [--out DIR] [--force] [--dry]
 Reads voice/lines.json (text) + shots.json (who), writes DIR/<id>.wav (24 kHz mono 16-bit, what render.py reads)
@@ -7,23 +7,14 @@ and DIR/dur.json. Key: ~/.arionro/elevenlabs.key. Starter plan = 40,000 characte
 import json, os, sys, time, wave, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CAST = {  # ElevenLabs premade voices
-    "NARR": "JBFqnCBsd6RMkjVDRZzb",   # George, British storyteller
-    "KAIRO": "bIHbv24MWmeRgasZH58o",  # Will, young, dry
-    "REN": "TX3LPaxmHKxFdv7VOQHJ",    # Liam, young, warm energy
-    "VOICE": "nPczCjzI2devNBz1zQrb",  # Brian, deep resonant
-    "SERIN": "pFZP5JQG7iQjIQuC4Bku",  # Lily, cool British
-    "HEDDA": "Xb7hH8MSUJpSbSDYk0k2",  # Alice, British
-    "TAV": "EXAVITQu4vr4xnSDxMaL",    # Sarah, confident
-}
-MODEL = "eleven_multilingual_v2"
+VOICES = json.load(open(os.path.join(ROOT, "../canon/voices.json")))  # the one fixed cast for every episode
 
 
-def tts(key, voice, text):
+def tts(key, who, text):
+    voice = VOICES["cast"][who]["voice_id"]
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=pcm_24000",
-        data=json.dumps({"text": text, "model_id": MODEL,
-                         "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.2}}).encode(),
+        data=json.dumps({"text": text, "model_id": VOICES["model_id"], "voice_settings": VOICES["settings"]}).encode(),
         headers={"xi-api-key": key, "Content-Type": "application/json"})
     for attempt in range(4):
         try:
@@ -54,7 +45,7 @@ def main():
     dp = os.path.join(out, "dur.json")
     dur = json.load(open(dp)) if os.path.exists(dp) else {}
     for l in todo:
-        pcm = tts(key, CAST[who[l["id"]]], l["text"])
+        pcm = tts(key, who[l["id"]], l["text"])
         with wave.open(os.path.join(out, l["id"] + ".wav"), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
         open(os.path.join(out, l["id"] + ".el"), "w").close()  # marks an ElevenLabs take (resume safe)
