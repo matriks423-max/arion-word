@@ -35,6 +35,7 @@ def build(src):
     title = re.sub(r"<[^>]+>", "", out[0])
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Arion World: {title}</title>
+<meta name="claude:search" content="A chapter of an illustrated dark fantasy novel, read top to bottom on a dark page with full-width anime-style pictures between the scenes. Also: web novel, light novel chapter, serial fiction.">
 <style>body{{max-width:38em;margin:0 auto;padding:1.2em;background:#111;color:#e8e2d6;font:1.08em/1.65 Georgia,serif}}
 h1{{text-align:center;font-weight:normal;margin:1.5em 0}} p{{margin:0 0 .9em}} .br{{text-align:center;margin:1.6em 0}}
 figure{{margin:1.8em -1.2em}} img{{width:100%;display:block}} .note{{font-size:.8em;color:#999;text-align:center}}</style></head><body>
