@@ -53,10 +53,11 @@ If a detail is not in this file, pick the plainest thing a Baltic town of that a
 
 - **Look**: anime / manga illustration. Clean confident line art, anime faces and eyes, expressive poses, the old Baltic world of sections 1-3 drawn in that style (brick gables, timber houses, fog, river). Never a Japanese setting: no pagodas, kimonos, shoji, torii, katana.
 - **Every chapter gets art.** Print: at least one plate per chapter, at the chapter start. Phone pages: the same plates (more may be added).
-- **Inside the print book (black-and-white)**: black-and-white manga line art with screentone shading, white background, no color, no text in the picture. Landscape 3:2, the subject whole (no cut heads, roofs, spires).
-- **Phone pages and cover (color)**: the same anime style in color; palette dark river blue, brick red, fog grey, one amber-gold accent (resonance). Cover title and pen name set as text by us, never drawn by the image model.
-- **Prompt template** (Canva generate-image), in this order:
-  `Anime manga illustration, black-and-white line art with screentone shading, clean ink lines, no color, no text.` (color version: `Anime illustration, detailed background, soft painterly anime colors, no text.`) + scene + place words from section 1 + character sheet from section 5 + `Old Hanseatic Baltic town, 1600s, Northern European architecture.`
+- **Book art = the episode look (owner 2026-12-10: "use what the other session created and the way they did it")**: one color 16:9 picture per chapter, made like the episode shots; the print plate is that picture turned greyscale by `books/plate_get.py` (autocontrast, 1600 px wide, 300 dpi). No separate ink/manga version.
+- **Prompt template** (Canva generate-image, aspectRatio LANDSCAPE_16_9, refs = the Canva character + place sheets in books/refs/):
+  `Dark fantasy anime illustration, highly detailed, sharp linework, cel shading, cinematic composition, professional anime key visual; dramatic lighting, deep shadow contrast, <light of the scene>, rich detailed background, atmospheric depth.` + scene with every MUST SHOW item (6.x) + `Whole figure(s) in frame.` + `Old Hanseatic Baltic city, Northern European, no Japanese elements, no text.` For a tall thing (the Gate) ask for a very wide shot with sky above it.
+- **Export route** (keeps 16:9 uncropped): Canva scratch design DAHY4Mkxevw page 72 (1920x1080). read-design open_transaction -> edit-design update_fill on PBqQnSFndzmbwFgt-LBqp8r0HYxvvyRG8 with the new asset -> check the thumbnail against the chapter -> commit -> export png page 72 width 1920 -> `python books/plate_get.py books/book01 chNN "<url>"` (writes plates/color/chNN.png + plates/chNN.png). print.py puts plates/chNN.png under the chapter title by itself.
+- Do not show a chapter's last-page twist in its picture: pick a scene from inside the chapter.
 - Before a picture goes into the book: look at it at full size. Check the brick/timber/tile look, that nothing modern or Japanese crept in, that faces match section 5, and (print) that it reads in black and white. Redo it if any check fails.
 - Every picture is AI-made: the book says so on the copyright page, and the KDP form says so.
 
@@ -64,3 +65,10 @@ If a detail is not in this file, pick the plainest thing a Baltic town of that a
 
 - The book rules from `book01/plan.md` (voice rules) stand. Describe the city with things from sections 1-3 only.
 - Small touches, never a tour: one concrete Baltic thing per scene beats a paragraph of description.
+
+### 6.x Pictures follow the text (owner 2026-12-10)
+Before any chapter picture: grep the chapter for every visible detail (body marks like Kairo's ink-stained right
+knuckles and hand side, clothes, time of day, weather, objects named in the scene) and list them as MUST SHOW.
+The prompt carries every MUST SHOW item; the result is checked against the list before the owner sees it.
+Book art = Canva generate-image with the Canva character + place sheets as references (local GPU art rejected).
+One picture approved by the owner before any batch.

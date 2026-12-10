@@ -67,7 +67,7 @@ def chapter(src, i):
         if b.startswith("# "):
             title = re.sub(r"^Chapter \d+:\s*", "", b[2:])
             out.append(f'<h1><span class="n">Chapter {NUM[i]}</span><span class="t">{inline(title)}</span></h1>')
-            plate = os.path.join(os.path.dirname(src), "plates", os.path.basename(src)[:-3] + ".png")
+            plate = os.path.join(os.path.dirname(os.path.abspath(src)), "plates", os.path.basename(src)[:-3] + ".png")
             if os.path.exists(plate):  # made by books/art.py from plates.txt
                 out.append(f'<figure class="plate"><img src="file://{plate}"></figure>')
         elif b == "*":
@@ -100,8 +100,12 @@ def main(book_dir):
     os.makedirs(os.path.join(book_dir, "print"), exist_ok=True)
     dst = os.path.join(book_dir, "print", "interior.pdf")
     pdf = HTML(string=doc, base_url=ROOT).render()
+    if len(pdf.pages) % 2:  # KDP cover table wants an even count; one blank last page is allowed
+        doc = doc.replace("</body>", '<div class="blank" style="break-before:page"></div></body>')
+        pdf = HTML(string=doc, base_url=ROOT).render()
     pdf.write_pdf(dst)
     n = len(pdf.pages)
+    assert n % 2 == 0, n
     assert n >= 75, f"KDP hardcover needs 75+ pages, got {n}"
     print(dst, n, "pages", len(chs), "chapters")
 

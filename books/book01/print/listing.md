@@ -6,7 +6,7 @@
 - **Author (pen name):** A. R. Linden
 - **Edition:** 1
 - **Format:** Hardcover, case laminate, 5.5 x 8.5 in, cream paper, black-and-white interior, matte cover
-- **Pages:** 145 (from books/book01/print/interior.pdf; rebuild with books/print.py if text changes)
+- **Pages:** 152 (from books/book01/print/interior.pdf; rebuild with books/print.py if text changes)
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).

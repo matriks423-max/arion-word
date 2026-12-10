@@ -8,6 +8,7 @@ Hardcover (case laminate), black & white interior, CREAM paper, 5.5 x 8.5 in, le
 | 145 | 13.126 x 9.917 | 0.551 |
 | 146 | 13.129 x 9.917 | 0.554 |
 | 150 | 13.139 x 9.917 | 0.564 |
+| 152 | 13.144 x 9.917 | 0.569 (formula) |
 | 160 | 13.164 x 9.917 | 0.589 |
 
 Spine = pages x 0.0025 + 0.189 in (cream).
@@ -25,4 +26,4 @@ The 0.394 hinge zone sits INSIDE each panel, next to the spine: keep text and ba
 Height: wrap 0.591 + 8.736 + wrap 0.591 = 9.917.
 
 Rules: one PDF, 300 dpi, back + spine + front as one image, file <= 40 MB.
-If the interior becomes 146 pages (KDP prefers an even count), use the 146 row.
+Interior is now 152 pages (12 plates, 2026-12-10): use the 152 row. Layout: wrap 0.591 | back 5.697 | spine 0.569 | front 5.697 | wrap 0.591 = 13.145. Re-check the KDP calculator for 152 before cover.pdf.
