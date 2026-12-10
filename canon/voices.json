@@ -1,15 +1,61 @@
 {
- "_note": "Fixed ElevenLabs cast for ALL Arion World episodes (owner 2026-12-10: same voice per character forever, clear and easy to follow). Keys = speaker codes used in episode scripts. Change a voice only with owner OK.",
+ "_note": "Fixed ElevenLabs cast for ALL Arion World episodes (owner 2026-12-10: same voice per character forever, clear and easy to follow). Keys = speaker codes used in episode scripts. Change a voice only with owner OK. Picked 2026-12-10 by ElevenLabs library usage (owner trusts our pick); library voices are added to the account as 'AW <name>'.",
  "model_id": "eleven_multilingual_v2",
- "settings": {"stability": 0.7, "similarity_boost": 0.8, "style": 0.0, "use_speaker_boost": true, "speed": 0.95},
+ "settings": {
+  "stability": 0.7,
+  "similarity_boost": 0.8,
+  "style": 0.0,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
  "cast": {
-  "NARR":  {"character": "Narrator",                          "voice_id": "JBFqnCBsd6RMkjVDRZzb", "voice": "George", "why": "warm British storyteller, slow and clear"},
-  "KAIRO": {"character": "char-kairo-voss",                   "voice_id": "bIHbv24MWmeRgasZH58o", "voice": "Will",   "why": "young, relaxed, dry"},
-  "REN":   {"character": "char-ren",                          "voice_id": "TX3LPaxmHKxFdv7VOQHJ", "voice": "Liam",   "why": "young, bright, quick"},
-  "SERIN": {"character": "char-serin-alda",                   "voice_id": "pFZP5JQG7iQjIQuC4Bku", "voice": "Lily",   "why": "cool, controlled, British"},
-  "MALEC": {"character": "char-director-malec-thorne",        "voice_id": "onwK4e9ZLuTAKqWW03F9", "voice": "Daniel", "why": "older, steady, never raises his voice"},
-  "VOICE": {"character": "char-the-voice",                    "voice_id": "nPczCjzI2devNBz1zQrb", "voice": "Brian",  "why": "deep, calm, resonant"},
-  "HEDDA": {"character": "Hedda (market trader)",             "voice_id": "Xb7hH8MSUJpSbSDYk0k2", "voice": "Alice",  "why": "clear British, older"},
-  "TAV":   {"character": "Tav",                               "voice_id": "EXAVITQu4vr4xnSDxMaL", "voice": "Sarah",  "why": "confident, clear"}
+  "NARR": {
+   "character": "Narrator",
+   "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+   "voice": "Jon (library)",
+   "why": "most-used male storyteller in the ElevenLabs library (7.3B chars/yr), warm and grounded"
+  },
+  "KAIRO": {
+   "character": "char-kairo-voss",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "voice": "Will",
+   "why": "young, relaxed, dry"
+  },
+  "REN": {
+   "character": "char-ren",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "voice": "Liam",
+   "why": "young, bright, quick"
+  },
+  "SERIN": {
+   "character": "char-serin-alda",
+   "voice_id": "Se2Vw1WbHmGbBbyWTuu4",
+   "voice": "Allison (library)",
+   "why": "most-used story voice overall (9.9B chars/yr), velvety, young British"
+  },
+  "MALEC": {
+   "character": "char-director-malec-thorne",
+   "voice_id": "goT3UYdM9bhm0n2lmKQx",
+   "voice": "Edward (library)",
+   "why": "top British character voice (2.1B chars/yr), dark and low"
+  },
+  "VOICE": {
+   "character": "char-the-voice",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "voice": "Brian",
+   "why": "deep, calm, resonant"
+  },
+  "HEDDA": {
+   "character": "Hedda (market trader)",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "voice": "Alice",
+   "why": "clear British, older"
+  },
+  "TAV": {
+   "character": "Tav",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "voice": "Sarah",
+   "why": "confident, clear"
+  }
  }
 }
