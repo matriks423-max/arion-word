@@ -57,3 +57,4 @@ Canon sources: `story_bible/season1_soil.json` (board the day before Ch 1), `cha
   Serin: report language aloud, warmer inside. The Voice: full careful sentences, never cryptic for show.
 - Scenes end on action, image or a line of dialogue. No summary paragraph at a chapter end.
 - Pipeline per chapter: write, canon check, stop-slop checks, humanizer pass, pictures, build.
+- Canon set in Ch6: Archivist Prenn is a woman; she let young Corvel into the closed library 20 years ago. Stolen grey stone (Ch4) is NOT Corvel's desk stone; thief still open. Kairo's false name at Corvel's = Mikus Saar (Mrs Saar's late husband, cooper). Ren paid Corvel with a walnut mantel clock that runs unwound.
