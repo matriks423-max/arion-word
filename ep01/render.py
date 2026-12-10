@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "out"); os.makedirs(os.path.join(OUT, "seg"), exist_ok=True)
 FPS, W, H, SR = 24, 1920, 1080, 48000
+FX_GAIN = 0.0  # owner 12-10: effects off, music + voices only (set 1.0 to bring them back)
 LEAD, GAP, TAIL, MIN_SEC, CLIP_SEC = 0.5, 0.45, 0.9, 3.0, 5.0
 DUR = json.load(open(os.path.join(ROOT, "voice/out/dur.json")))
 REFS = json.load(open(os.path.join(ROOT, "refs.json")))
@@ -161,7 +162,7 @@ def main():
     env = smooth(np.abs(voice), SR // 10)
     duck = 1 - .55 * np.clip(env / .02, 0, 1)
     duck = smooth(duck, SR // 4)
-    mix = voice + fx * (.25 + .75 * duck) + mus * duck
+    mix = voice + FX_GAIN * fx * (.25 + .75 * duck) + mus * duck
     raw = os.path.join(OUT, "mix-raw.wav")
     with wave.open(raw, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)

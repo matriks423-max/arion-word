@@ -4,6 +4,7 @@
 - Voices: python el_voice.py [--force]; old Kokoro takes kept in voice/kokoro/ (not in git).
 - mux (Windows ffmpeg): ffmpeg -i out/video.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest out/ep01.mp4
 - check: g01 ink hand reads as Kairo's LEFT (dark, hard to tell); redraw only if owner sees it.
+- 12-10 v5: sound effects OFF (render.py FX_GAIN = 0, owner: music + voices spot on, effects disturbing).
 - 12-10 owner round 2 ("effects disturbing", "clock line vs picture", "story a bit rugged", "voices a bit robotic", "animate key moments"):
   - effects ~half (ambience .14, hits .28, ducked under speech); m17 new picture, all clocks one time.
   - story: m05 NARR explains Kairo's Guild file (one incident, three = evaluation) before Tav/Serin use it; d01 line matches its sunset picture.
