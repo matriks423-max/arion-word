@@ -72,3 +72,13 @@ knuckles and hand side, clothes, time of day, weather, objects named in the scen
 The prompt carries every MUST SHOW item; the result is checked against the list before the owner sees it.
 Book art = Canva generate-image with the Canva character + place sheets as references (local GPU art rejected).
 One picture approved by the owner before any batch.
+
+### 6.y Picture mistakes we made (owner 2026-12-10: "We need to be more careful about small details!")
+Owner found 6 of 12 book plates wrong; all redone 12-10 (plates-check.md has each row). What went wrong, and the rule now:
+- **Remade instead of reused.** A new look broke the YouTube story. Rule: start from the episode pictures and refs; never restyle a character.
+- **Small detail missing** (ch03 no ink on Kairo's hand, ch09 no pen behind each ear, ch05 copper teapot instead of brown). Rule: write the MUST SHOW list from the chapter text first, make each item LARGE in the frame, and zoom-crop to check each item at full size (PIL crop) before saving. A thumbnail check is not a check.
+- **Ren in his apron outside the shop** (ch04). Rule: write "NO apron, no bib, no straps" when he is not at the bench; the model adds it from his sheet.
+- **Extra hand** (ch10: Kairo had three hands). Rule: add "each person has exactly two arms and two hands" and count hands, fingers, ears in the zoom crop.
+- **Left/right.** Ren's watch is on his LEFT wrist (screen right when he faces us); Kairo's ink is on his RIGHT knuckles. Check the side.
+- **Canva tool trap:** edit-design cannot apply and commit in one call: apply with keep_open, then commit with empty operations.
+- A missing detail is fixed by a new Canva picture, not by painting over it: hand edits in another style show in print.
