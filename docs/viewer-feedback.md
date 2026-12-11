@@ -3,7 +3,7 @@
 > **RULE (Toms, 2026-12-11):** "You don't pick all of them otherwise we will drift away; we both decide what to take from people's comments or not."
 > - Part A holds only Toms' own notes, or points he said yes to.
 > - Part B holds viewer points. Each waits for Toms' yes or no.
-> - Never move a viewer point into Part A without his OK: ask him with buttons. A "no" gets deleted, with the date.
+> - Never move a viewer point into Part A without his OK: ask him with buttons. A "no" moves to Declined, with the date.
 
 ## A. RULES (Toms' own notes / approved)
 
