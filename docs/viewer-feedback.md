@@ -19,6 +19,9 @@
    - Do the same for prices, laws, guild rules and factions.
 7. **Animation step by step (Toms, 12-11).** Full animation is too much to manage. Add a little more movement each episode.
 8. **The touch skill is Kairo's (Toms, 12-11).** This is a canon fact from Toms, not a viewer idea.
+9. **Daily-life moments (viewer idea V2, Toms OK 12-11).** Small everyday moments such as work, neighbours, rumours and routines, beyond the crowds in A1.
+10. **Touch clearly Kairo's on screen (viewer idea V3, Toms OK 12-11).** Show it from his point of view, with a visible cause and effect, so no one gives it to another character.
+11. **Keep passing mentions of other factions (viewer idea V4, Toms OK 12-11).**
 
 Toms' words in full: "Idk I feel for me it needed a bit more. Feel more like anime. Less narration. More dialog oriented. More emotions. More world building. Like when he got paid, you could have showed how their money system works in their dialog"
 
@@ -27,8 +30,5 @@ Toms' words in full: "Idk I feel for me it needed a bit more. Feel more like ani
 Source: ep01 Discord thread, 2026-12-11.
 
 - **V1. Kairo should struggle more** (viewer 1, "was hoping to see him struggle more"). Idea: a real cost, failure or painful choice on screen.
-- **V2. More of the feel of daily life** (viewer 1). Small everyday moments such as work, neighbours, rumours and routines, beyond the crowds Toms already asked for in A1.
-- **V3. Make it clearer on screen that the touch skill is Kairo's** (Springleaf thought the woman had touch telepathy). Idea: show it from his point of view, with a visible cause and effect.
-- **V4. Keep passing mentions of other factions** (viewer 1 liked these: "you do feel it, how they mention other factions").
 
 Also said: Springleaf compared Kairo's gift to real "automatic writing" in drawings ("concept is cool"). This is a comment, not a change.
