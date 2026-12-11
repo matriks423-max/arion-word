@@ -13,3 +13,7 @@
   - motion: 12 Canva H3 Max clips in clips/ (c02 c03 c06 c10 m01 m03 m17 d01 d07 d11 d14 g01) + test-episode clipA/B (n10, n13). Silent, 1344x768, cropped to 16:9.
   - known: c10 clip relights the guttered candle; d14 still + clip show Serin's hair up (script says loose) - both from approved stills, fix only if owner sees it.
   - clips/ not in git (200 MB); Canva video ids: c02 VAHdW7mHe-c c03 VAHdW6jjJGA c06 VAHdWzCVLrw c10 VAHdWxChpH0 m01 VAHdW7GukiA m03 VAHdWzEFFjA m17 VAHdW42AuCo d01 VAHdW-OWCYU d07 VAHdW9kXquQ d11 VAHdW_iMexA d14 VAHdW3oRiCQ g01 VAHdW7qbH00. v4 render 10.8 min, -14.6 LUFS, peak -1.8, phone 28.3 MB; stt_check: 144/144 lines say their words.
+- 12-10 v6 (owner: "still shows the same time on the clocks" at 2:48 = m11): AI image models paint every clock at ~10:10, prompts do not fix it.
+  - fix = tools/clock_hands.py: erases each dial's hands (inpaint) and paints new ones at a set time, per face ellipse in tools/m07_faces.json / m11_faces.json (cx, cy, rx, ry, angle, "H:MM"[, "dark"]). tools/clock_fit.py fits a face ellipse from a seed point (good on frontal faces; check the overlay, set loose ones by hand).
+  - m07: 23 dials, all different times. m11: own picture now (Canva MAHdXJUyl3Q, Kairo at the dark wooden clock, hands repainted to 3:12, 18 other dials all different); was a reuse of m07 with no stopped clock.
+  - rule: any clock in a picture whose time the story names = set the hands with clock_hands.py, then zoom every dial before render.

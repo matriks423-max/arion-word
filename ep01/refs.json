@@ -67,8 +67,7 @@
   "d12": "shots/d11.png",
   "d16": "shots/d14.png",
   "n08": "shots/n06.png",
-  "r03": "../test-episode/shots/s20.png",
-  "m11": "shots/m07.png"
+  "r03": "../test-episode/shots/s20.png"
  },
  "generated": {
   "c02": "MAHdRws_a1o",
@@ -100,6 +99,7 @@
   "n06": "MAHdSaGAVSc",
   "r07": "MAHdSYN7nKs",
   "g01": "MAHdWh65-e4",
-  "m17": "MAHdW4gC_Rg"
+  "m17": "MAHdW4gC_Rg",
+  "m11": "MAHdXJUyl3Q"
  }
 }

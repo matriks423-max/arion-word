@@ -119,7 +119,7 @@ def main():
         sec = round(max(sec, CLIP_SEC if is_clip else MIN_SEC) * FPS) / FPS
         out = os.path.join(OUT, "seg", f"{s['id']}.mp4")
         fx = (",fade=t=in:st=0:d=0.35" if new_in else "") + (f",fade=t=out:st={sec - .35:.3f}:d=0.35" if new_out else "")
-        key = f"{src}|{sec}|{s['move']}|{fx}"
+        st = os.stat(src); key = f"{src}|{st.st_mtime_ns}|{st.st_size}|{sec}|{s['move']}|{fx}"  # file stamp: a replaced picture re-renders
         stamp = out + ".key"
         if not (os.path.exists(out) and os.path.exists(stamp) and open(stamp).read() == key):
             (seg_clip(src, sec, out, fx) if is_clip else seg_still(src, sec, s["move"], out, fx)); open(stamp, "w").write(key)

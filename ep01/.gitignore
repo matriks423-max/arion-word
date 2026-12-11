@@ -2,3 +2,6 @@ voice/sample/
 voice/kokoro/
 voice/cast/
 voice/v2/
+cand/
+*.log
+publish/*.mp4
