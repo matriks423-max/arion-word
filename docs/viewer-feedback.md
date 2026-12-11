@@ -15,6 +15,10 @@
    - The people are background set dressing only: no new lines, actions or plot for them (see A0).
    - Every picture prompt for a market, street, shop, station or square asks for background people.
    - Check each shot before render. A place stays empty only when the story says so (night, curfew, evacuated).
+   - **Easter eggs (Toms, 12-11), the one allowed exception to A0:** "We can use future characters in the background people so it's like Easter egg we need Easter eggs."
+     - Background crowds include characters who appear LATER in the book, drawn in their canon look from the canon character sheets (canon/characters/, story_bible/characters.json), so they match when they arrive.
+     - They stay silent: no lines, no plot, no name shown, no camera focus.
+     - Log every hidden character per episode in docs/easter-eggs.md: episode, shot id, character, where in the frame.
 2. **Feel like anime (Toms, 12-11).** Scenes play out between characters on screen, not over them.
 3. **Less narration (Toms, 12-11).** The narrator only opens and closes, or bridges time jumps. Anything a character could say or show goes into dialogue or action.
 4. **Dialogue first (Toms, 12-11).** Each scene is built around an exchange between characters: reactions, interruptions, banter.
