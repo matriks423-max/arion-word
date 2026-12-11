@@ -20,4 +20,4 @@
 
 ## Next episode: read docs/viewer-feedback.md first. Part A = Toms' rules (follow). Part B = viewer ideas NOT decided: never apply one without Toms' yes (ask with buttons). Toms 12-11: "we both decide what to take from people's comments".
 
-## Episode length (Toms 12-11): aim for about 20 min. Whole chapters only, no padding. Map: docs/episode-map.md (PROPOSAL until Toms OKs).
+## Episode length (Toms 12-11): aim for about 20 min. Whole chapters only, no padding. Map: docs/episode-map.md (APPROVED 12-11: Ep02 = ch02+03 ... Ep07 = ch12 finale).

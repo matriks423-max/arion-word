@@ -1,4 +1,4 @@
-# Episode map, Book 1 (PROPOSAL until Toms says yes)
+# Episode map, Book 1 (APPROVED by Toms 2026-12-11)
 
 Target: about 20 minutes per episode (Toms 12-11). Whole chapters only; no padding (A0).
 
@@ -12,7 +12,7 @@ Target: about 20 minutes per episode (Toms 12-11). Whole chapters only; no paddi
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | words | 6861 | 4133 | 2572 | 1868 | 4142 | 3767 | 3277 | 3539 | 3021 | 3025 | 3209 | 3348 |
 
-## Proposed map (pairs in book order)
+## Map (pairs in book order)
 | Episode | Chapters | Words | Est. min (new style) |
 |---|---|---|---|
 | Ep01 | ch01 | 6861 | done, 10.8 min |
@@ -21,4 +21,4 @@ Target: about 20 minutes per episode (Toms 12-11). Whole chapters only; no paddi
 | Ep04 | ch06 + ch07 | 7044 | about 18-21 |
 | Ep05 | ch08 + ch09 | 6560 | about 16-20 |
 | Ep06 | ch10 + ch11 | 6234 | about 16-19 |
-| Ep07 | ch12 | 3348 | about 8-10 (finale alone), or pair with Book 2 ch13 |
+| Ep07 | ch12 | 3348 | about 8-10, short finale alone (Toms 12-11), closes Book 1 |
