@@ -1,32 +1,34 @@
-# Viewer feedback (read before writing the next episode)
+# Episode feedback (read before writing the next episode)
 
-## Ep01 "Ashburn Lane" — Discord, 2026-12-11
+> **RULE (Toms, 2026-12-11):** "You don't pick all of them otherwise we will drift away; we both decide what to take from people's comments or not."
+> - Part A holds only Toms' own notes, or points he said yes to.
+> - Part B holds viewer points. Each waits for Toms' yes or no.
+> - Never move a viewer point into Part A without his OK: ask him with buttons. A "no" gets deleted, with the date.
 
-**Viewer 1**
-- Liked it. The dialogue is good and adds to the world building.
-- Wants more of the feel of *living in* the world: daily life, streets, people, routines. Mentioning other factions already helps.
-- Hoped to see Kairo **struggle more**.
+## A. RULES (Toms' own notes / approved)
 
-**Springleaf_**
-- "Concept is cool."
-- Read it as: Kairo = automatic writing, but in drawings; the woman = touch telepathy. "Those are real things."
+1. **Public places have people (Toms, 12-11).** "The market should have had crowds of people, and when they are in public places there should be other people."
+   - Every picture prompt for a market, street, shop, station or square asks for background people.
+   - Check each shot before render. A place stays empty only when the story says so (night, curfew, evacuated).
+2. **Feel like anime (Toms, 12-11).** Scenes play out between characters on screen, not over them.
+3. **Less narration (Toms, 12-11).** The narrator only opens and closes, or bridges time jumps. Anything a character could say or show goes into dialogue or action.
+4. **Dialogue first (Toms, 12-11).** Each scene is built around an exchange between characters: reactions, interruptions, banter.
+5. **More emotion (Toms, 12-11).** Faces and voices show it: anger, fear, embarrassment, relief. Use close-ups on the big beats, and give the voice lines emotion tags.
+6. **World building through dialogue (Toms, 12-11).** Show how the world works inside everyday talk, not in narrator exposition.
+   - Toms' example: when Kairo gets paid, the coins, the amount, what it buys and who takes a cut come up in the conversation.
+   - Do the same for prices, laws, guild rules and factions.
+7. **Animation step by step (Toms, 12-11).** Full animation is too much to manage. Add a little more movement each episode.
+8. **The touch skill is Kairo's (Toms, 12-11).** This is a canon fact from Toms, not a viewer idea.
 
-**Toms (answer in the thread)**
-- Full animation is possible, but too much to manage this way. Improve step by step each episode.
-- **The touch is Kairo's skill, not the woman's.** Springleaf read it the other way, so ep01 did not make this clear.
+Toms' words in full: "Idk I feel for me it needed a bit more. Feel more like anime. Less narration. More dialog oriented. More emotions. More world building. Like when he got paid, you could have showed how their money system works in their dialog"
 
-## For the next episode
-1. **The world looked empty (Toms, 2026-12-11).** Public places need people: the market shows real crowds; streets, shops, stations and squares have passers-by in the background. Every picture prompt for a public place asks for background people. Check each shot before render: no empty market or street unless the story says it is empty (night, curfew, evacuated). Also add small everyday moments (work, neighbours, prices, rumours), not only plot scenes.
-2. Kairo struggles on screen: a real cost, a failure, or a choice that hurts, not just events happening to him.
-3. Make it clear that the touch skill belongs to **Kairo**. Show it from his point of view, with a visible cause and effect, so no one gives it to the other character.
-4. Keep what worked: the dialogue, and passing mentions of other factions.
-5. Animation: a little more movement each episode, within what we can manage (no full animation).
+## B. VIEWER IDEAS, NOT DECIDED (wait for Toms' yes/no)
 
-## Owner rules (Toms, 2026-12-11)
-> "Idk I feel for me it needed a bit more. Feel more like anime. Less narration. More dialog oriented. More emotions. More world building. Like when he got paid, you could have showed how their money system works in their dialog"
+Source: ep01 Discord thread, 2026-12-11.
 
-6. **Feel like anime.** Scenes play out between characters on screen, not over them.
-7. **Less narration.** The narrator only opens and closes, or bridges time jumps. Anything a character could say or show goes into dialogue or action.
-8. **Dialogue first.** Each scene is built around an exchange between characters: reactions, interruptions, banter.
-9. **More emotion.** Faces and voices show it: anger, fear, embarrassment, relief. Use close-ups on the big beats, and give the voice lines emotion tags.
-10. **World building through dialogue.** Show how the world works inside everyday talk, not in narrator exposition. Example: when Kairo gets paid, the coins, the amount, what it buys and who takes a cut come up in the conversation. Do the same for prices, laws, guild rules and factions.
+- **V1. Kairo should struggle more** (viewer 1, "was hoping to see him struggle more"). Idea: a real cost, failure or painful choice on screen.
+- **V2. More of the feel of daily life** (viewer 1). Small everyday moments such as work, neighbours, rumours and routines, beyond the crowds Toms already asked for in A1.
+- **V3. Make it clearer on screen that the touch skill is Kairo's** (Springleaf thought the woman had touch telepathy). Idea: show it from his point of view, with a visible cause and effect.
+- **V4. Keep passing mentions of other factions** (viewer 1 liked these: "you do feel it, how they mention other factions").
+
+Also said: Springleaf compared Kairo's gift to real "automatic writing" in drawings ("concept is cool"). This is a comment, not a change.

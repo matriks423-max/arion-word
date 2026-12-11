@@ -18,4 +18,4 @@
   - m07: 23 dials, all different times. m11: own picture now (Canva MAHdXJUyl3Q, Kairo at the dark wooden clock, hands repainted to 3:12, 18 other dials all different); was a reuse of m07 with no stopped clock.
   - rule: any clock in a picture whose time the story names = set the hands with clock_hands.py, then zoom every dial before render.
 
-## Next episode: read docs/viewer-feedback.md first (ep01 viewer notes: world texture, Kairo struggles more, touch = Kairo skill must read clearly)
+## Next episode: read docs/viewer-feedback.md first. Part A = Toms' rules (follow). Part B = viewer ideas NOT decided: never apply one without Toms' yes (ask with buttons). Toms 12-11: "we both decide what to take from people's comments".
