@@ -36,6 +36,10 @@
 10. **Touch clearly Kairo's on screen (viewer idea V3, Toms OK 12-11).** Show it from his point of view, with a visible cause and effect, so no one gives it to another character. This is the A0 'show it clearly' rule applied to Kairo's touch.
 11. **Keep passing mentions of other factions (viewer idea V4, Toms OK 12-11).**
 
+12. **Episodes aim for about 20 minutes (Toms, 12-11).** "We aim for 20min episodes anyways from now on."
+   - Reach the length with whole book chapters only. Never pad or invent (A0).
+   - Pairing short chapters needs Toms' OK. See the episode map in docs/episode-map.md.
+
 Toms' words in full: "Idk I feel for me it needed a bit more. Feel more like anime. Less narration. More dialog oriented. More emotions. More world building. Like when he got paid, you could have showed how their money system works in their dialog"
 
 ## B. VIEWER IDEAS, NOT DECIDED (wait for Toms' yes/no)
