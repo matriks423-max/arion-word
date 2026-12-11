@@ -7,7 +7,12 @@
 
 ## A. RULES (Toms' own notes / approved)
 
+0. **The book is the source (Toms, 12-11). This rule wins over every rule below.** "We just follow the story from the book and don't create anything that isn't in the book but if naturally something comes up we need ofc show what we mean by it. Like if somebody uses magic we clearly show it."
+   - Never add scenes, events, characters or world facts that are not in the book.
+   - Every power, use of magic or strange event that IS in the book is shown clearly on screen, so viewers understand it.
+   - Example: Kairo reading an item's history by touch. Show it from his side: he touches the item (cause), we see what he sees (the vision), then what it does to him or the scene (effect). The Discord viewer was confused by this in ep01.
 1. **Public places have people (Toms, 12-11).** "The market should have had crowds of people, and when they are in public places there should be other people."
+   - The people are background set dressing only: no new lines, actions or plot for them (see A0).
    - Every picture prompt for a market, street, shop, station or square asks for background people.
    - Check each shot before render. A place stays empty only when the story says so (night, curfew, evacuated).
 2. **Feel like anime (Toms, 12-11).** Scenes play out between characters on screen, not over them.
@@ -17,10 +22,11 @@
 6. **World building through dialogue (Toms, 12-11).** Show how the world works inside everyday talk, not in narrator exposition.
    - Toms' example: when Kairo gets paid, the coins, the amount, what it buys and who takes a cut come up in the conversation.
    - Do the same for prices, laws, guild rules and factions.
+   - Only facts the book holds (A0). This rule moves exposition into dialogue. It never invents new lore.
 7. **Animation step by step (Toms, 12-11).** Full animation is too much to manage. Add a little more movement each episode.
 8. **The touch skill is Kairo's (Toms, 12-11).** This is a canon fact from Toms, not a viewer idea.
-9. **Daily-life moments (viewer idea V2, Toms OK 12-11).** Small everyday moments such as work, neighbours, rumours and routines, beyond the crowds in A1.
-10. **Touch clearly Kairo's on screen (viewer idea V3, Toms OK 12-11).** Show it from his point of view, with a visible cause and effect, so no one gives it to another character.
+9. **Daily-life moments (viewer idea V2, Toms OK 12-11).** Small everyday moments such as work, neighbours, rumours and routines, beyond the crowds in A1. Only moments the book has, or texture inside a book scene. No new scenes (A0).
+10. **Touch clearly Kairo's on screen (viewer idea V3, Toms OK 12-11).** Show it from his point of view, with a visible cause and effect, so no one gives it to another character. This is the A0 'show it clearly' rule applied to Kairo's touch.
 11. **Keep passing mentions of other factions (viewer idea V4, Toms OK 12-11).**
 
 Toms' words in full: "Idk I feel for me it needed a bit more. Feel more like anime. Less narration. More dialog oriented. More emotions. More world building. Like when he got paid, you could have showed how their money system works in their dialog"
@@ -29,6 +35,10 @@ Toms' words in full: "Idk I feel for me it needed a bit more. Feel more like ani
 
 Source: ep01 Discord thread, 2026-12-11.
 
-- **V1. Kairo should struggle more** (viewer 1, "was hoping to see him struggle more"). Idea: a real cost, failure or painful choice on screen.
+- (none open)
 
 Also said: Springleaf compared Kairo's gift to real "automatic writing" in drawings ("concept is cool"). This is a comment, not a change.
+
+## Declined
+
+- **V1. Kairo should struggle more** (viewer 1). Toms 12-11: NO. We follow the book (A0). Kairo struggles only where the book has him struggle.
