@@ -16,7 +16,7 @@
 - **The touch is Kairo's skill, not the woman's.** Springleaf read it the other way, so ep01 did not make this clear.
 
 ## For the next episode
-1. Add world texture: small everyday moments (market, work, neighbours, prices, rumours), not only plot scenes.
+1. **The world looked empty (Toms, 2026-12-11).** Public places need people: the market shows real crowds; streets, shops, stations and squares have passers-by in the background. Every picture prompt for a public place asks for background people. Check each shot before render: no empty market or street unless the story says it is empty (night, curfew, evacuated). Also add small everyday moments (work, neighbours, prices, rumours), not only plot scenes.
 2. Kairo struggles on screen: a real cost, a failure, or a choice that hurts, not just events happening to him.
 3. Make it clear that the touch skill belongs to **Kairo**. Show it from his point of view, with a visible cause and effect, so no one gives it to the other character.
 4. Keep what worked: the dialogue, and passing mentions of other factions.
