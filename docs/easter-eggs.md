@@ -1,7 +1,18 @@
 # Easter eggs: future characters hidden in background crowds
 
-Rule: docs/viewer-feedback.md A1 (Toms, 12-11). Characters are drawn in their canon look from canon/characters/ and story_bible/characters.json. They stay silent: no lines, no name, no plot.
+Source: books/book01/plan.md (the planned cameos). Rule: docs/viewer-feedback.md A1 (Toms, 12-11).
+Characters are drawn in their canon look (canon/characters/, story_bible/characters.json, story_bible/future_hooks.json). They stay silent: no lines, no name, no plot.
+
+## Planned in the book (plan.md)
+
+| Chapter / episode | Cameo | Look | Status |
+|---|---|---|---|
+| Ch1 / ep01 Ashburn Lane | Fael, cameo 1: silver-haired woman at the morning market, watching | older woman, silver hair, watching only (hook 018) | **MISSING in ep01.** Morning market shots m03 and m04 have no such woman (checked 2026-12-11) |
+| Ch7 | Fael, cameo 2: silver-haired mitten seller at the Gate market | same | to do |
+| Ch10 | Fael, cameo 3: silver plait, watching at the morning market (hook 018) | same | to do |
+
+## Placed in episodes
 
 | Episode | Shot id | Character | Where in frame | First real appearance |
 |---|---|---|---|---|
-| ep01 | (none yet) | | | |
+| (none yet) | | | | |

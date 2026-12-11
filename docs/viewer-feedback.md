@@ -16,7 +16,8 @@
    - Every picture prompt for a market, street, shop, station or square asks for background people.
    - Check each shot before render. A place stays empty only when the story says so (night, curfew, evacuated).
    - **Easter eggs (Toms, 12-11), the one allowed exception to A0:** "We can use future characters in the background people so it's like Easter egg we need Easter eggs."
-     - Background crowds include characters who appear LATER in the book, drawn in their canon look from the canon character sheets (canon/characters/, story_bible/characters.json), so they match when they arrive.
+     - Already part of the story plan: books/book01/plan.md lists the cameos (Fael, 3 early silent cameos). plan.md is the source for WHO and WHERE. Hook 018 in story_bible/future_hooks.json gives her look: older woman, silver hair (plait), only "watching".
+     - Every cameo in plan.md must be in the matching episode's shot prompts. Extra free cameos of other future characters are allowed in crowds, drawn in their canon look from the canon character sheets (canon/characters/, story_bible/characters.json), so they match when they arrive.
      - They stay silent: no lines, no plot, no name shown, no camera focus.
      - Log every hidden character per episode in docs/easter-eggs.md: episode, shot id, character, where in the frame.
 2. **Feel like anime (Toms, 12-11).** Scenes play out between characters on screen, not over them.
