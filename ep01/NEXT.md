@@ -21,3 +21,5 @@
 ## Next episode: read docs/viewer-feedback.md first. Part A = Toms' rules (follow). Part B = viewer ideas NOT decided: never apply one without Toms' yes (ask with buttons). Toms 12-11: "we both decide what to take from people's comments".
 
 ## Episode length (Toms 12-11): aim for about 20 min. Whole chapters only, no padding. Map: docs/episode-map.md (APPROVED 12-11: Ep02 = ch02+03 ... Ep07 = ch12 finale).
+
+## Shorts per episode (Toms 12-11): 3 Shorts per episode via shorts.py (edit SHORTS list: hook + first/last subtitle line). 9:16, <60 s, hook 0-3 s, big captions below picture, end card "Full episode on the channel". Existing footage only (A0). Upload Private, AI use = Yes, episode link in description; show Toms the clips first, he makes them public. Linking a Short to the episode (Related video) needs one-time YouTube verification: Toms only.
