@@ -52,9 +52,9 @@ def check(book):
         need(os.path.exists(os.path.join(os.path.dirname(ROOT), u)), "missing plate " + u)
     need(n_pics == len(used), f"epub has {n_pics} plates, chapters use {len(used)}")
 
-    src = glob.glob(p("ch*.md")) + glob.glob(p("plates", "*.png")) + [p("book.json")]
+    src = glob.glob(p("ch*.md")) + glob.glob(p("plates", "*.png")) + [p("book.json"), os.path.join(ROOT, "meta.py")]
     newest = max(map(os.path.getmtime, src))
-    for f in (p("print", "interior.pdf"), p("ebook", M["slug"] + ".epub")):
+    for f in (p("print", "interior.pdf"), p("print", "interior-upload.pdf"), p("print", "cover.pdf"), p("ebook", M["slug"] + ".epub"), p("ebook", "cover.jpg")):
         need(os.path.getmtime(f) >= newest, "stale, rebuild: " + f)
     need(os.path.getmtime(p("print", "cover.pdf")) >= os.path.getmtime(p("print", "cover-front.png")), "stale, rebuild: cover.pdf")
 

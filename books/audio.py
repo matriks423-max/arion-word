@@ -30,7 +30,7 @@ def main(src):
     work = os.path.splitext(src)[0] + "-audio"
     lines, order = [], []
     M = meta(os.path.dirname(os.path.abspath(src)))
-    intro = f'{M["label"]}. {M["title"]}.'
+    intro = f'Arion World, Book {M["number"]}. {M["title"]}.'  # plain number: a voice reads "Book I" as "Book eye"
     for i, b in enumerate([intro] + list(blocks(src))):
         if b is None:
             order.append(None)

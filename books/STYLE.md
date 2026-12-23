@@ -62,9 +62,9 @@ If a detail is not in this file, pick the plainest thing a Baltic town of that a
 - Every picture is AI-made: the book says so on the copyright page, and the KDP form says so.
 
 ### 6.z Covers and names (owner 2026-12-23)
-- Every book is named **Arion World Book N: Title**: KDP title field, cover, spine, title page, ebook. The one source is `books/meta.py`; never type a name by hand in a script. Set the title right BEFORE the first publish: a hardcover title locks after 72 hours.
+- Every book is named **Arion World Book N: Title**, N in Roman numerals (I, II, III; owner 2026-12-23), while the KDP series number stays 1, 2, 3: KDP title field, cover, spine, title page, ebook. The one source is `books/meta.py`; never type a name by hand in a script. Set the title right BEFORE the first publish: a hardcover title locks after 72 hours.
 - Every cover is Book 1's layout: ONE main figure, large, whole, centred, body turned away and face looking over the shoulder; wet cobbles, brick gables, warm lamps low, pale-blue misty sky with the spiral tower upper left; top third calm for the title. No small figures, no black sky. Use Book 1's cover-front.png as the Canva reference.
-- Before any upload: rebuild (epub.py, print.py, cover.py), then `python books/check.py` must PASS, then look at both covers side by side.
+- Before any upload: rebuild (epub.py and cover.py on Windows; print.py in WSL with ~/print-venv/bin/python; then shrink.py), then `python books/check.py` must PASS, then look at both covers side by side.
 
 ## 7. Prose
 
