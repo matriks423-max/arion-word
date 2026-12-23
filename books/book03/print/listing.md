@@ -10,7 +10,7 @@
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).
-- **ISBN:** not assigned yet (KDP free hardcover ISBN).
+- **ISBN:** hardcover not made yet (KDP free ISBN; slot opens Sunday 2026-12-27 00:00 UTC). Kindle A2U3DUSL7QPZGL submitted 2026-12-23 at $3.99 + KDP Select, 70%, DRM on, series number 3, in review.
 - **Price:** hardcover $22.99, Kindle $3.99 + KDP Select (owner's pick, same as Books I and II). We make no sales promise.
 
 ## Description (paste as is)
@@ -33,8 +33,8 @@ The Count is the third book of Arion World: a slow-burning dark fantasy of fog, 
 6. slow burn fantasy on the run
 7. hidden magic city fantasy
 
-## Categories (3)
+## Categories (3, as set on the Kindle)
 
-1. Fiction > Fantasy > Dark Fantasy
-2. Fiction > Fantasy > Urban & Paranormal (or Fiction > Fantasy > Epic if not offered)
-3. Fiction > Coming of Age
+1. Science Fiction & Fantasy > Fantasy > Dark Fantasy
+2. Science Fiction & Fantasy > Fantasy > Coming of Age
+3. Science Fiction & Fantasy > Fantasy > Gaslamp
