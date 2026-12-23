@@ -10,7 +10,7 @@
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).
-- **ISBN:** 9798156135295 (KDP free ISBN, hardcover edition 2, KDP id AS41AWCVTN5). Submitted 2026-12-23, in KDP review. Kindle renamed and resubmitted the same day; series id P2ZMX4FD5JK. ROMAN numerals (owner 2026-12-23, later the same day): Kindle and hardcover still carry the earlier title at Amazon until it finishes publishing; scheduled task arion-world-hardcover-followup replaces title, cover and files.
+- **ISBN:** 9798156135295 (KDP free ISBN, hardcover edition 2, KDP id AS41AWCVTN5). Submitted 2026-12-23, in KDP review. Kindle renamed and resubmitted the same day; series id P2ZMX4FD5JK. ROMAN numerals (owner 2026-12-23, later the same day): Kindle A2K4V9JKAGIR1M resubmitted with it 2026-12-23 19:05 UTC. The hardcover still carries the earlier title until Amazon finishes publishing; scheduled task arion-world-hardcover-followup replaces title, cover and files.
 - **Price:** hardcover $22.99, Kindle $3.99 + KDP Select. We make no sales promise.
 
 ## Hardcover description, first line only (KDP rule for a new edition with a new title)
