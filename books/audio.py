@@ -4,6 +4,7 @@ Writes <chapter>.mp3 next to the chapter (mono 64 kbit/s, -16 LUFS, the usual au
 """
 import json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
+from meta import meta
 
 LIB = "/mnt/c/Users/Toms/Projects/arion-video/lemo-opuscar"
 NARR = {"voice": "bm_george", "speed": 0.95, "lang": "en-gb"}
@@ -14,7 +15,7 @@ GAP, BREAK = 0.45, 1.6  # seconds of silence after a paragraph / at a scene brea
 def blocks(src):
     for b in re.split(r"\n\s*\n", open(src, encoding="utf-8").read().strip()):
         b = b.strip()
-        if b.startswith("[[pic"):
+        if b.startswith("[["):
             continue
         if b == "*":
             yield None
@@ -28,8 +29,8 @@ def blocks(src):
 def main(src):
     work = os.path.splitext(src)[0] + "-audio"
     lines, order = [], []
-    book = os.path.basename(os.path.dirname(os.path.abspath(src)))
-    intro = f"Arion World. Book {int(book[-2:])}, Ashburn Lane." if book.startswith("book") else "Arion World."
+    M = meta(os.path.dirname(os.path.abspath(src)))
+    intro = f'{M["label"]}. {M["title"]}.'
     for i, b in enumerate([intro] + list(blocks(src))):
         if b is None:
             order.append(None)

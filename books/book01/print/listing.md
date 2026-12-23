@@ -1,10 +1,10 @@
-# KDP listing: Ashburn Lane (Arion World, Book One)
+# KDP listing: Arion World Book 1: Ashburn Lane
 
-- **Title:** Ashburn Lane
+- **Title:** Arion World Book 1: Ashburn Lane
 - **Subtitle:** A Dark Fantasy Novel
-- **Series:** Arion World, Book 1
+- **Series:** Arion World, number 1
 - **Author (pen name):** A. R. Linden
-- **Edition:** 1
+- **Edition:** hardcover 2 (the first hardcover, "Ashburn Lane" YAQXGGSJVGE / 9798151009188, has a locked title: retire it when edition 2 is live). Hardcover description starts with the note below. Kindle A2K4V9JKAGIR1M keeps edition 1.
 - **Format:** Hardcover, case laminate, 5.5 x 8.5 in, cream paper, black-and-white interior, matte cover
 - **Pages:** 152 (from books/book01/print/interior.pdf; rebuild with books/print.py if text changes)
 - **Language:** English
@@ -13,7 +13,11 @@
 - **ISBN:** use KDP's free hardcover ISBN
 - **Price:** owner decides at upload. We make no sales promise.
 
-## Description (paste as is; 1,217 characters)
+## Hardcover description, first line only (KDP rule for a new edition with a new title)
+
+Previously published as Ashburn Lane by A. R. Linden.
+
+## Description (paste as is)
 
 In the outer districts of Caelum City, the houses are built on top of something older.
 

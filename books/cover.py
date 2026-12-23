@@ -4,8 +4,9 @@ usage: python books/cover.py books/book01 <front.png> <pages>
 Layout left to right: wrap | back | spine | front | wrap; wrap also top + bottom.
 Numbers from books/book01/print/kdp-hardcover-cover-spec.md (cream paper).
 """
-import json, os, sys
-from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+import os, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, JpegImagePlugin  # Jpeg: PDF saving needs it loaded
+from meta import PEN, meta
 
 DPI = 300
 WRAP, PANEL_W, PANEL_H, HINGE, SAFE = 0.591, 5.697, 8.736, 0.394, 0.125
@@ -44,8 +45,30 @@ def spaced(draw, xy, text, f, fill, track, anchor_center=True):
         x += w + track
 
 
+def front_text(d, M, x0, x1, top, k=1.0):
+    """Title block in the sky, the same on every book: series + number, title, author. k scales it. Returns its bottom y."""
+    def line(text, size, y, track):
+        size, track = round(size * k), round(track * k)
+        while text_w(d, text, font(size), track) > (x1 - x0) * 0.94:
+            size -= 2
+        spaced(d, ((x0 + x1) // 2, y), text, font(size), INK, track)
+        return y + round(size * 1.25)
+    y = line(M["label"].upper(), 104, top, 12)
+    y = line(M["title"].upper(), 190, y + px(0.04 * k), 12)
+    return line(PEN.upper(), 64, y + px(0.06 * k), 14)
+
+
+def ebook_front(book):
+    """Ebook cover: the front art, uncropped, with the same title block as the print book."""
+    im = Image.open(os.path.join(book, "print", "cover-front.png")).convert("RGB")
+    im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+    y = front_text(ImageDraw.Draw(im), meta(book), 60, 1540, 90, k=0.95)
+    assert y < im.height * 0.33, f"title block reaches the figure: {y}"
+    return im
+
+
 def build(book, front_png, pages):
-    M = json.load(open(os.path.join(book, "book.json"), encoding="utf-8"))
+    M = meta(book)
     T = M["title"].upper()
     spine = pages * 0.0025 + 0.189
     W, H = int((WRAP * 2 + PANEL_W * 2 + spine) * DPI), px(WRAP * 2 + PANEL_H)  # int: never wider than KDP's size
@@ -73,23 +96,15 @@ def build(book, front_png, pages):
     d = ImageDraw.Draw(cover)
     # front text: all in the sky above Kairo's head, inside the safe area (hinge side + outer SAFE kept clear)
     fx0, fx1 = front_x0 + px(HINGE), front_x0 + px(PANEL_W) - px(SAFE)
-    cx = (fx0 + fx1) // 2
-    def line(text, size, y, track):
-        while text_w(d, text, font(size), track) > (fx1 - fx0) * 0.92:
-            size -= 2
-        spaced(d, (cx, y), text, font(size), INK, track)
-        return y + round(size * 1.25)
-    y = line("A. R. LINDEN", 72, top + px(0.45), 16)
-    y = line(T, 190, y + px(0.12), 12)
-    y = line("ARION WORLD  ·  " + M["book"].upper(), 46, y + px(0.02), 10)
+    y = front_text(d, M, fx0, fx1, top + px(0.4))
     assert y < px(3.2), f"front text reaches Kairo's head: {y}"
 
     # spine: title top-down, author at the foot (KDP spine reads top to bottom)
     sp = Image.new("RGB", (H, front_x0 - spine_x0), DARK)
     sd = ImageDraw.Draw(sp)
     mid = sp.height // 2 - 34
-    spaced(sd, (top + px(0.4), mid), T, font(60), INK, 8, anchor_center=False)
-    spaced(sd, (bot - px(2.0), mid), "A. R. LINDEN", font(50), INK, 8, anchor_center=False)
+    spaced(sd, (top + px(0.4), mid), f'{M["label"].upper()}  ·  {T}', font(52), INK, 6, anchor_center=False)
+    spaced(sd, (bot - px(2.0), mid), PEN.upper(), font(50), INK, 8, anchor_center=False)
     cover.paste(sp.rotate(-90, expand=True), (spine_x0, 0))
 
     # back text: blurb in the safe area, clear of the hinge and KDP's barcode box (bottom right)

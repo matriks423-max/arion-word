@@ -6,9 +6,11 @@ Same text rules as print.py (curly quotes, *em*, `*` breaks, chapter plates); pi
 because KDP charges a delivery fee per MB on 70% royalty.
 """
 import glob, html, io, os, re, sys, uuid, zipfile
+from datetime import date
 from PIL import Image
+from cover import ebook_front
+from meta import PEN, SERIES, meta, reading_order
 
-PEN = "A. R. Linden"
 NUM = ("One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen "
        "Eighteen Nineteen Twenty Twenty-One Twenty-Two Twenty-Three Twenty-Four Twenty-Five Twenty-Six").split()
 CSS = """body{font-family:serif;line-height:1.4;margin:0 .3em}
@@ -20,12 +22,6 @@ h1+p,.br+p,figure+p,.noind{text-indent:0}
 .br{text-align:center;margin:1em 0;text-indent:0}
 figure{margin:1em 0;text-align:center}figure img{max-width:100%}
 .c{text-align:center;text-indent:0}"""
-
-
-def meta(book_dir):
-    """<book>/book.json: title, book ("Book Two"), slug (ebook file name)."""
-    import json
-    return json.load(open(os.path.join(book_dir, "book.json"), encoding="utf-8"))
 
 
 def num(src):
@@ -43,7 +39,7 @@ def inline(t):
 
 
 def jpg(src, width, q=78):
-    im = Image.open(src).convert("RGB")
+    im = (src if isinstance(src, Image.Image) else Image.open(src)).convert("RGB")
     if im.width > width:
         im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
     b = io.BytesIO()
@@ -88,15 +84,17 @@ def main(book_dir):
     TITLE = M["title"]
     dst = os.path.join(book_dir, "ebook")
     os.makedirs(dst, exist_ok=True)
-    front = os.path.join(book_dir, "print", "cover-front.png")
+    front = ebook_front(book_dir)  # the art WITH title, series + number and author (was the bare art: owner bug 12-23)
     cover = jpg(front, 1600, 90)
     open(os.path.join(dst, "cover.jpg"), "wb").write(cover)  # separate KDP ebook cover upload
 
+    order = "".join(f'<p class="c">{html.escape(curly(t))}</p>' for t in reading_order())
     images = {"img/cover.jpg": jpg(front, 1000, 80)}
     pages = [("cover.xhtml", "Cover", '<div class="c"><img src="img/cover.jpg" alt="Cover"/></div>'),
              ("title.xhtml", "Title Page",
-              f'<p class="c" style="margin-top:3em;letter-spacing:.25em">ARION WORLD</p><h1 style="page-break-before:auto">'
-              f'<span class="t">{TITLE}</span></h1><p class="c">{M["book"]}</p><p class="c" style="margin-top:3em">{PEN}</p>'),
+              f'<p class="c" style="margin-top:3em;letter-spacing:.25em">{M["label"].upper()}</p><h1 style="page-break-before:auto">'
+              f'<span class="t">{TITLE}</span></h1><p class="c" style="margin-top:3em">{PEN}</p>'),
+             ("order.xhtml", "Reading order", f'<p class="c" style="margin-top:3em">Read in this order</p><p class="noind">&#160;</p>{order}'),
              ("copyright.xhtml", "Copyright",
               f'<p class="noind">Copyright &#169; 2026 {PEN}. All rights reserved.</p><p class="noind">&#160;</p>'
               '<p class="noind">No part of this book may be reproduced in any form without written permission from the author, except for brief quotations in a review.</p><p class="noind">&#160;</p>'
@@ -123,8 +121,8 @@ def main(book_dir):
     opf = f"""<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">{uid}</dc:identifier>
-<dc:title>{TITLE}</dc:title><meta property="belongs-to-collection" id="series">Arion World</meta><meta refines="#series" property="collection-type">series</meta><meta refines="#series" property="group-position">{M["number"]}</meta><dc:creator>{PEN}</dc:creator><dc:language>en</dc:language>
-<meta property="dcterms:modified">2026-12-10T00:00:00Z</meta><meta name="cover" content="i0"/></metadata>
+<dc:title>{html.escape(M["full"])}</dc:title><meta property="belongs-to-collection" id="series">{SERIES}</meta><meta refines="#series" property="collection-type">series</meta><meta refines="#series" property="group-position">{M["number"]}</meta><dc:creator>{PEN}</dc:creator><dc:language>en</dc:language>
+<meta property="dcterms:modified">{date.today()}T00:00:00Z</meta><meta name="cover" content="i0"/></metadata>
 <manifest>{"".join(manifest)}</manifest><spine>{spine}</spine></package>"""
 
     out = os.path.join(dst, M["slug"] + ".epub")

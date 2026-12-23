@@ -6,10 +6,10 @@ Pictures: `[[plate path.png]]` lines become full-width grayscale plates; old `[[
 """
 import glob, html, os, re, sys
 from weasyprint import HTML
+from meta import PEN, meta, reading_order
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, "books", "fonts")
-PEN = "A. R. Linden"
 NUM = ("One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen "
        "Eighteen Nineteen Twenty Twenty-One Twenty-Two Twenty-Three Twenty-Four Twenty-Five Twenty-Six").split()
 
@@ -30,6 +30,9 @@ body {{ margin: 0; }}
 .title {{ padding-top: 1.6in; }}
 .title .series {{ font-size: 11pt; letter-spacing: .25em; text-transform: uppercase; }}
 .title .book {{ font-size: 26pt; margin: .25in 0; letter-spacing: .05em; }}
+.order {{ padding-top: 2.6in; font-size: 11pt; line-height: 1.7; }}
+.order p {{ text-align: center; text-indent: 0; }}
+.order .h {{ letter-spacing: .2em; text-transform: uppercase; font-size: 9pt; margin-bottom: .8em; }}
 .title .pen {{ font-size: 13pt; margin-top: 2.4in; letter-spacing: .15em; }}
 .copy {{ padding-top: 3.6in; text-align: left; font-size: 8.5pt; line-height: 1.45; }}
 .copy p {{ margin: 0 0 .7em; text-indent: 0; }}
@@ -46,12 +49,6 @@ figure img {{ width: 100%; }}
 section h1 {{ margin-top: .6in; }}
 .plate {{ margin: 0 0 .3in; }}
 """
-
-
-def meta(book_dir):
-    """<book>/book.json: title, book ("Book Two"), slug (ebook file name)."""
-    import json
-    return json.load(open(os.path.join(book_dir, "book.json"), encoding="utf-8"))
 
 
 def num(src):
@@ -92,22 +89,24 @@ def chapter(src):
     return "<section>" + "\n".join(out) + "</section>"
 
 
-def front(book, sub):
-    return f"""<div class="front half">{book}</div><div class="blank"></div>
-<div class="front title"><div class="series">Arion World</div><div class="book">{book}</div>
-<div>{sub}</div><div class="pen">{PEN}</div></div>
+def front(m):
+    order = "".join(f"<p>{html.escape(curly(t))}</p>" for t in reading_order())
+    return f"""<div class="front half">{m["title"]}</div>
+<div class="front order"><p class="h">Read in this order</p>{order}</div>
+<div class="front title"><div class="series">{m["label"]}</div><div class="book">{m["title"]}</div>
+<div class="pen">{PEN}</div></div>
 <div class="front copy">
 <p>Copyright &copy; 2026 {PEN}. All rights reserved.</p>
 <p>No part of this book may be reproduced in any form without written permission from the author, except for brief quotations in a review.</p>
 <p>This is a work of fiction. Names, characters, places and events are the product of the author's imagination. Any resemblance to real persons, living or dead, or to real events is coincidental.</p>
 <p>This book was written with the help of AI tools and edited by the author. The illustrations were made with AI image tools and edited by the author.</p>
-<p>First edition, 2026.</p></div>"""
+<p>{m.get("edition", "First edition")}, 2026.</p></div>"""
 
 
 def main(book_dir):
     chs = sorted(glob.glob(os.path.join(book_dir, "ch[0-9][0-9].md")))
     M = meta(book_dir)
-    body = front(M["title"], M["book"]) + "".join(chapter(c) for c in chs)
+    body = front(M) + "".join(chapter(c) for c in chs)
     doc = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
     os.makedirs(os.path.join(book_dir, "print"), exist_ok=True)
     dst = os.path.join(book_dir, "print", "interior.pdf")

@@ -11,11 +11,14 @@ Fixed during the check:
 - Text: ch23 called Field Director Vane "he" with a hat; ch16 and STYLE.md make her a small woman in grey gloves, no hat. ch23 fixed to match. Tobias's cardigan made grey (ch23, ch24).
 - Blurb: "brings bread, socks and rules" had no source in the text; now "bread, knitted socks and a candle" (ch18).
 
+- 2026-12-23 (owner: "2nd picture looks terrible"): cover redone in Book 1's layout: the seamstress alone and large, looking over her shoulder, blue mist, spiral tower. The old one had tiny figures from behind and a black sky.
+- ch17: he poured the tea onto a closed barrel; text says a bucket with a lid. Redone.
+- ch14-b: showed a thin white-haired man in the Chancellor's chair; text has Kalns (broad, pink, thin fair hair) sitting and Malec standing. Redone.
+
 Accepted small notes:
 - Dena's linen cap reads a bit like a headscarf.
 - ch16-c: Serin's coat looks near-black, not slate-grey.
 - ch18-b: ghostly dream scene; Kairo's scar and ink not visible.
-- Cover: a thin band on Ren's right wrist.
 - ch23-c: Serin's ring not clearly visible.
 
 Builds: ebook/the-seamstress.epub (37 images = 36 plates + cover), print/interior.pdf 172 pages (5.5x8.5, fonts embedded, one plate per page), print/cover.pdf 13.193x9.917 in, spine 0.619 in (172 pp cream).

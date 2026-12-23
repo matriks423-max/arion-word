@@ -1,8 +1,8 @@
-# KDP listing: The Seamstress (Arion World, Book Two)
+# KDP listing: Arion World Book 2: The Seamstress
 
-- **Title:** The Seamstress
+- **Title:** Arion World Book 2: The Seamstress
 - **Subtitle:** A Dark Fantasy Novel
-- **Series:** Arion World, Book 2 (same series as Ashburn Lane)
+- **Series:** Arion World, number 2
 - **Author (pen name):** A. R. Linden
 - **Edition:** 1
 - **Formats:** Hardcover (case laminate, 5.5 x 8.5 in, cream paper, black-and-white interior, matte cover) + Kindle ebook
