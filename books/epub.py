@@ -9,10 +9,9 @@ import glob, html, io, os, re, sys, uuid, zipfile
 from datetime import date
 from PIL import Image
 from cover import ebook_front
-from meta import PEN, SERIES, meta, reading_order
+from meta import PEN, SERIES, meta, reading_order, words
 
-NUM = ("One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen "
-       "Eighteen Nineteen Twenty Twenty-One Twenty-Two Twenty-Three Twenty-Four Twenty-Five Twenty-Six").split()
+NUM = [words(n) for n in range(1, 200)]
 CSS = """body{font-family:serif;line-height:1.4;margin:0 .3em}
 p{margin:0;text-indent:1.4em;text-align:justify}
 h1{font-weight:normal;text-align:center;margin:2em 0 1em;page-break-before:always}

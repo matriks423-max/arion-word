@@ -19,6 +19,19 @@ def roman(n):
 assert [roman(n) for n in (1, 2, 4, 9, 14, 48)] == ["I", "II", "IV", "IX", "XIV", "XLVIII"]
 
 
+def words(n):
+    """Chapter number in words, 1 to 199 (the series counts chapters straight through all books)."""
+    ones = ("", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen",
+            "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen")
+    tens = ("", "", "Twenty", "Thirty", "Forty", "Fifty", "Sixty", "Seventy", "Eighty", "Ninety")
+    if n >= 100:
+        return "One Hundred" + (" and " + words(n - 100) if n > 100 else "")
+    return ones[n] if n < 20 else tens[n // 10] + ("-" + ones[n % 10] if n % 10 else "")
+
+
+assert [words(n) for n in (1, 12, 20, 24, 36, 100, 165)] == ["One", "Twelve", "Twenty", "Twenty-Four", "Thirty-Six", "One Hundred", "One Hundred and Sixty-Five"]
+
+
 def meta(book_dir):
     """<book>/book.json: title, number, slug. Adds label "Arion World Book I" and full "Arion World Book I: Ashburn Lane"."""
     m = json.load(open(os.path.join(book_dir, "book.json"), encoding="utf-8"))

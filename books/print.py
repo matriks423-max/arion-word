@@ -6,12 +6,11 @@ Pictures: `[[plate path.png]]` lines become full-width grayscale plates; old `[[
 """
 import glob, html, os, re, sys
 from weasyprint import HTML
-from meta import PEN, meta, reading_order
+from meta import PEN, meta, reading_order, words
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, "books", "fonts")
-NUM = ("One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen "
-       "Eighteen Nineteen Twenty Twenty-One Twenty-Two Twenty-Three Twenty-Four Twenty-Five Twenty-Six").split()
+NUM = [words(n) for n in range(1, 200)]
 
 CSS = f"""
 @font-face {{ font-family: Gar; src: url('file://{FONTS}/EBGaramond.ttf'); font-style: normal; }}
