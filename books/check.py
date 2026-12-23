@@ -1,4 +1,4 @@
-"""Release check: run before any upload. python books/check.py [books/book0X ...]   (default: every book)
+"""Release check: run before any upload. python books/check.py [books/book0X ...]   (default: every book with a book.json)
 Fails when a book does not say "Arion World Book N: Title" everywhere, or a file is older than its source.
 The cover TEXT is drawn from meta.py, so this checks the ebook cover is not the bare art and nothing is stale;
 whether each picture fits the story still needs eyes (plates-check.md)."""
@@ -63,5 +63,5 @@ def check(book):
 
 
 if __name__ == "__main__":
-    books = sys.argv[1:] or sorted(glob.glob(os.path.join(ROOT, "book[0-9][0-9]")))
+    books = sys.argv[1:] or sorted(os.path.dirname(p) for p in glob.glob(os.path.join(ROOT, "book[0-9][0-9]", "book.json")))
     sys.exit(0 if all([check(b) for b in books]) else 1)
