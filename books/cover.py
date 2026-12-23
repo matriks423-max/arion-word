@@ -4,7 +4,7 @@ usage: python books/cover.py books/book01 <front.png> <pages>
 Layout left to right: wrap | back | spine | front | wrap; wrap also top + bottom.
 Numbers from books/book01/print/kdp-hardcover-cover-spec.md (cream paper).
 """
-import os, sys
+import json, os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 DPI = 300
@@ -45,6 +45,8 @@ def spaced(draw, xy, text, f, fill, track, anchor_center=True):
 
 
 def build(book, front_png, pages):
+    M = json.load(open(os.path.join(book, "book.json"), encoding="utf-8"))
+    T = M["title"].upper()
     spine = pages * 0.0025 + 0.189
     W, H = int((WRAP * 2 + PANEL_W * 2 + spine) * DPI), px(WRAP * 2 + PANEL_H)  # int: never wider than KDP's size
     back_x0, spine_x0 = px(WRAP), px(WRAP + PANEL_W)
@@ -78,15 +80,15 @@ def build(book, front_png, pages):
         spaced(d, (cx, y), text, font(size), INK, track)
         return y + round(size * 1.25)
     y = line("A. R. LINDEN", 72, top + px(0.45), 16)
-    y = line("ASHBURN LANE", 190, y + px(0.12), 12)
-    y = line("ARION WORLD  ·  BOOK ONE", 46, y + px(0.02), 10)
+    y = line(T, 190, y + px(0.12), 12)
+    y = line("ARION WORLD  ·  " + M["book"].upper(), 46, y + px(0.02), 10)
     assert y < px(3.2), f"front text reaches Kairo's head: {y}"
 
     # spine: title top-down, author at the foot (KDP spine reads top to bottom)
     sp = Image.new("RGB", (H, front_x0 - spine_x0), DARK)
     sd = ImageDraw.Draw(sp)
     mid = sp.height // 2 - 34
-    spaced(sd, (top + px(0.4), mid), "ASHBURN LANE", font(60), INK, 8, anchor_center=False)
+    spaced(sd, (top + px(0.4), mid), T, font(60), INK, 8, anchor_center=False)
     spaced(sd, (bot - px(2.0), mid), "A. R. LINDEN", font(50), INK, 8, anchor_center=False)
     cover.paste(sp.rotate(-90, expand=True), (spine_x0, 0))
 

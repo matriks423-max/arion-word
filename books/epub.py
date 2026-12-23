@@ -1,7 +1,7 @@
 """Build the Kindle ebook (EPUB 3) and the ebook cover JPG for KDP.
 
 Run:  python books/epub.py books/book01
-Writes <book>/ebook/ashburn-lane.epub and <book>/ebook/cover.jpg.
+Writes <book>/ebook/<slug>.epub and <book>/ebook/cover.jpg.
 Same text rules as print.py (curly quotes, *em*, `*` breaks, chapter plates); pictures go in as small JPEGs
 because KDP charges a delivery fee per MB on 70% royalty.
 """
@@ -9,8 +9,8 @@ import glob, html, io, os, re, sys, uuid, zipfile
 from PIL import Image
 
 PEN = "A. R. Linden"
-TITLE = "Ashburn Lane"
-NUM = "One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen".split()
+NUM = ("One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen "
+       "Eighteen Nineteen Twenty Twenty-One Twenty-Two Twenty-Three Twenty-Four Twenty-Five Twenty-Six").split()
 CSS = """body{font-family:serif;line-height:1.4;margin:0 .3em}
 p{margin:0;text-indent:1.4em;text-align:justify}
 h1{font-weight:normal;text-align:center;margin:2em 0 1em;page-break-before:always}
@@ -20,6 +20,16 @@ h1+p,.br+p,figure+p,.noind{text-indent:0}
 .br{text-align:center;margin:1em 0;text-indent:0}
 figure{margin:1em 0;text-align:center}figure img{max-width:100%}
 .c{text-align:center;text-indent:0}"""
+
+
+def meta(book_dir):
+    """<book>/book.json: title, book ("Book Two"), slug (ebook file name)."""
+    import json
+    return json.load(open(os.path.join(book_dir, "book.json"), encoding="utf-8"))
+
+
+def num(src):
+    return int(os.path.basename(src)[2:4])  # ch13.md -> 13; Book Two goes on from Book One
 
 
 def curly(t):
@@ -47,21 +57,26 @@ def xhtml(title, body):
             f'<title>{html.escape(title)}</title><link rel="stylesheet" href="style.css"/></head><body>{body}</body></html>')
 
 
-def chapter(src, i, images):
-    out, title = [], ""
+def chapter(src, images):
+    out, title, i = [], "", num(src) - 1
+    d = os.path.dirname(os.path.abspath(src))
     for b in (x.strip() for x in re.split(r"\n\s*\n", open(src, encoding="utf-8").read().strip())):
         if b.startswith("# "):
             title = re.sub(r"^Chapter \d+:\s*", "", b[2:])
             out.append(f'<h1><span class="n">Chapter {NUM[i]}</span><span class="t">{inline(title)}</span></h1>')
-            plate = os.path.join(os.path.dirname(os.path.abspath(src)), "plates", os.path.basename(src)[:-3] + ".png")
+            plate = os.path.join(d, "plates", os.path.basename(src)[:-3] + ".png")
             if os.path.exists(plate):
                 name = f"img/plate{i + 1:02d}.jpg"
                 images[name] = jpg(plate, 1000)
                 out.append(f'<figure><img src="{name}" alt="Chapter {i + 1} illustration"/></figure>')
         elif b == "*":
             out.append('<p class="br">*</p>')
-        elif b.startswith("[[pic ") or b.startswith("[[plate "):
-            continue  # print.py skips pic lines; no chapter uses extra plate lines yet
+        elif m := re.fullmatch(r"\[\[plate (.+)\]\]", b):
+            name = f"img/{os.path.basename(m.group(1))[:-4]}.jpg"
+            images[name] = jpg(os.path.join(os.path.dirname(os.path.dirname(d)), m.group(1)), 1000)
+            out.append(f'<figure><img src="{name}" alt="Illustration"/></figure>')
+        elif b.startswith("[[pic "):
+            continue
         else:
             out.append(f"<p>{inline(b)}</p>")
     return title, "\n".join(out)
@@ -69,6 +84,8 @@ def chapter(src, i, images):
 
 def main(book_dir):
     chs = sorted(glob.glob(os.path.join(book_dir, "ch[0-9][0-9].md")))
+    M = meta(book_dir)
+    TITLE = M["title"]
     dst = os.path.join(book_dir, "ebook")
     os.makedirs(dst, exist_ok=True)
     front = os.path.join(book_dir, "print", "cover-front.png")
@@ -79,24 +96,24 @@ def main(book_dir):
     pages = [("cover.xhtml", "Cover", '<div class="c"><img src="img/cover.jpg" alt="Cover"/></div>'),
              ("title.xhtml", "Title Page",
               f'<p class="c" style="margin-top:3em;letter-spacing:.25em">ARION WORLD</p><h1 style="page-break-before:auto">'
-              f'<span class="t">{TITLE}</span></h1><p class="c">Book One</p><p class="c" style="margin-top:3em">{PEN}</p>'),
+              f'<span class="t">{TITLE}</span></h1><p class="c">{M["book"]}</p><p class="c" style="margin-top:3em">{PEN}</p>'),
              ("copyright.xhtml", "Copyright",
               f'<p class="noind">Copyright &#169; 2026 {PEN}. All rights reserved.</p><p class="noind">&#160;</p>'
               '<p class="noind">No part of this book may be reproduced in any form without written permission from the author, except for brief quotations in a review.</p><p class="noind">&#160;</p>'
               "<p class=\"noind\">This is a work of fiction. Names, characters, places and events are the product of the author's imagination. Any resemblance to real persons, living or dead, or to real events is coincidental.</p><p class=\"noind\">&#160;</p>"
               '<p class="noind">This book was written with the help of AI tools and edited by the author. The illustrations were made with AI image tools and edited by the author.</p>')]
     toc = []
-    for i, c in enumerate(chs):
-        t, body = chapter(c, i, images)
-        f = f"ch{i + 1:02d}.xhtml"
-        pages.append((f, f"Chapter {NUM[i]}: {t}", body))
-        toc.append((f, f"Chapter {NUM[i]}: {t}"))
+    for c in chs:
+        t, body = chapter(c, images)
+        f, n = f"ch{num(c):02d}.xhtml", NUM[num(c) - 1]
+        pages.append((f, f"Chapter {n}: {t}", body))
+        toc.append((f, f"Chapter {n}: {t}"))
 
     nav = xhtml("Contents", '<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>' +
                 "".join(f'<li><a href="{f}">{html.escape(t)}</a></li>' for f, t in toc) + "</ol></nav>"
                 '<nav epub:type="landmarks" hidden=""><ol><li><a epub:type="cover" href="cover.xhtml">Cover</a></li>'
                 f'<li><a epub:type="toc" href="nav.xhtml">Contents</a></li><li><a epub:type="bodymatter" href="{toc[0][0]}">Start</a></li></ol></nav>')
-    uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "arion-world/ashburn-lane/ebook"))
+    uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, f"arion-world/{M['slug']}/ebook"))
     manifest = ['<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
                 '<item id="css" href="style.css" media-type="text/css"/>']
     manifest += [f'<item id="p{n}" href="{f}" media-type="application/xhtml+xml"/>' for n, (f, _, _) in enumerate(pages)]
@@ -106,11 +123,11 @@ def main(book_dir):
     opf = f"""<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">{uid}</dc:identifier>
-<dc:title>{TITLE}</dc:title><dc:creator>{PEN}</dc:creator><dc:language>en</dc:language>
+<dc:title>{TITLE}</dc:title><meta property="belongs-to-collection" id="series">Arion World</meta><meta refines="#series" property="collection-type">series</meta><meta refines="#series" property="group-position">{M["number"]}</meta><dc:creator>{PEN}</dc:creator><dc:language>en</dc:language>
 <meta property="dcterms:modified">2026-12-10T00:00:00Z</meta><meta name="cover" content="i0"/></metadata>
 <manifest>{"".join(manifest)}</manifest><spine>{spine}</spine></package>"""
 
-    out = os.path.join(dst, "ashburn-lane.epub")
+    out = os.path.join(dst, M["slug"] + ".epub")
     with zipfile.ZipFile(out, "w") as z:
         z.writestr("mimetype", "application/epub+zip", compress_type=zipfile.ZIP_STORED)  # must be first, stored
         z.writestr("META-INF/container.xml", '<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">'
@@ -131,7 +148,7 @@ def main(book_dir):
         for n in z.namelist():
             if n.endswith((".xhtml", ".opf")):
                 md.parseString(z.read(n))
-    assert len(toc) == len(chs) == 12, len(toc)
+    assert len(toc) == len(chs) == 12, len(toc)  # both books have twelve chapters
     print(out, round(os.path.getsize(out) / 1e6, 2), "MB,", len(toc), "chapters,", len(images), "images")
 
 

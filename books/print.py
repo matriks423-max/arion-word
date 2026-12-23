@@ -1,6 +1,6 @@
 """Build the KDP hardcover interior PDF (5.5 x 8.5 in, no bleed, fonts embedded).
 
-Run in WSL (weasyprint needs Pango):  ~/print-venv/bin/python books/print.py books/book01
+Run in WSL (weasyprint needs Pango):  ~/print-venv/bin/python books/print.py books/book01  (title from <book>/book.json)
 Reads ch*.md in order and writes <book>/print/interior.pdf, then prints the page count (the cover spine needs it).
 Pictures: `[[plate path.png]]` lines become full-width grayscale plates; old `[[pic ...]]` colour lines are skipped.
 """
@@ -10,7 +10,8 @@ from weasyprint import HTML
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, "books", "fonts")
 PEN = "A. R. Linden"
-NUM = "One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen".split()
+NUM = ("One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen "
+       "Eighteen Nineteen Twenty Twenty-One Twenty-Two Twenty-Three Twenty-Four Twenty-Five Twenty-Six").split()
 
 CSS = f"""
 @font-face {{ font-family: Gar; src: url('file://{FONTS}/EBGaramond.ttf'); font-style: normal; }}
@@ -47,6 +48,16 @@ section h1 {{ margin-top: .6in; }}
 """
 
 
+def meta(book_dir):
+    """<book>/book.json: title, book ("Book Two"), slug (ebook file name)."""
+    import json
+    return json.load(open(os.path.join(book_dir, "book.json"), encoding="utf-8"))
+
+
+def num(src):
+    return int(os.path.basename(src)[2:4])  # ch13.md -> 13; Book Two goes on from Book One
+
+
 def curly(t):
     # Opening quote at text start or after space/bracket/opening quote; every other mark closes.
     t = re.sub(r'(^|[\s(\[*‘])"', "\\1“", t)
@@ -61,8 +72,8 @@ def inline(t):
 assert curly('"It\'s fine," he said. "\'Not yet,\' it said."') == "“It’s fine,” he said. “‘Not yet,’ it said.”"
 
 
-def chapter(src, i):
-    out = []
+def chapter(src):
+    out, i = [], num(src) - 1
     for b in (x.strip() for x in re.split(r"\n\s*\n", open(src, encoding="utf-8").read().strip())):
         if b.startswith("# "):
             title = re.sub(r"^Chapter \d+:\s*", "", b[2:])
@@ -95,7 +106,8 @@ def front(book, sub):
 
 def main(book_dir):
     chs = sorted(glob.glob(os.path.join(book_dir, "ch[0-9][0-9].md")))
-    body = front("Ashburn Lane", "Book One") + "".join(chapter(c, i) for i, c in enumerate(chs))
+    M = meta(book_dir)
+    body = front(M["title"], M["book"]) + "".join(chapter(c) for c in chs)
     doc = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
     os.makedirs(os.path.join(book_dir, "print"), exist_ok=True)
     dst = os.path.join(book_dir, "print", "interior.pdf")
