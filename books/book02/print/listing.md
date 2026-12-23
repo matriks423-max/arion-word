@@ -10,7 +10,7 @@
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).
-- **ISBN:** 9798156097951 (KDP free hardcover ISBN). Submitted 2026-12-23, in KDP review; Kindle $3.99 + KDP Select. Uploaded interior was a JPEG-recompressed copy (8.3 MB, upload cap 10 MB).
+- **ISBN:** 9798156097951 (KDP free hardcover ISBN). Hardcover YCPNQ0KS3AA submitted 2026-12-23 under the OLD title: rename it within 72 h of going live. Kindle AD8CTQMUIKQ3 renamed and resubmitted 2026-12-23. Uploaded interior was a JPEG-recompressed copy (8.3 MB, upload cap 10 MB).
 - **Price:** hardcover $22.99, Kindle $3.99 + KDP Select (owner's pick). We make no sales promise.
 
 ## Description (paste as is)

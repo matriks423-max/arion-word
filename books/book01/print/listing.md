@@ -10,8 +10,8 @@
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).
-- **ISBN:** use KDP's free hardcover ISBN
-- **Price:** owner decides at upload. We make no sales promise.
+- **ISBN:** 9798156135295 (KDP free ISBN, hardcover edition 2, KDP id AS41AWCVTN5). Submitted 2026-12-23, in KDP review. Kindle renamed and resubmitted the same day; series id P2ZMX4FD5JK.
+- **Price:** hardcover $22.99, Kindle $3.99 + KDP Select. We make no sales promise.
 
 ## Hardcover description, first line only (KDP rule for a new edition with a new title)
 
