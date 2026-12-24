@@ -4,13 +4,13 @@
 - **Subtitle:** A Dark Fantasy Novel
 - **Series:** Arion World, number 1
 - **Author (pen name):** A. R. Linden
-- **Edition:** hardcover 2 (the first hardcover, "Ashburn Lane" YAQXGGSJVGE / 9798151009188, has a locked title: retire it when edition 2 is live). Hardcover description starts with the note below. Kindle A2K4V9JKAGIR1M keeps edition 1.
+- **Edition:** hardcover 2 (the first hardcover, "Ashburn Lane" YAQXGGSJVGE / 9798151009188, had a locked title: unlinked from the Kindle and unpublished 2026-12-24, not deleted). Hardcover description starts with the note below. Kindle A2K4V9JKAGIR1M keeps edition 1.
 - **Format:** Hardcover, case laminate, 5.5 x 8.5 in, cream paper, black-and-white interior, matte cover
 - **Pages:** 152 (from books/book01/print/interior.pdf; rebuild with books/print.py if text changes)
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).
-- **ISBN:** 9798156135295 (KDP free ISBN, hardcover edition 2, KDP id AS41AWCVTN5). Went live 2026-12-23 as "Book 1"; resubmitted the same night with the Roman title, cover and file. Kindle renamed and resubmitted the same day; series id P2ZMX4FD5JK. ROMAN numerals (owner 2026-12-23, later the same day): Kindle A2K4V9JKAGIR1M resubmitted with it 2026-12-23 19:05 UTC. The hardcover still carries the earlier title until Amazon finishes publishing; scheduled task arion-world-hardcover-followup replaces title, cover and files.
+- **ISBN:** 9798156135295 (KDP free ISBN, hardcover edition 2, KDP id AS41AWCVTN5). Went live 2026-12-23 as "Book 1"; resubmitted the same night with the Roman title, cover and file. Kindle renamed and resubmitted the same day; series id P2ZMX4FD5JK. ROMAN numerals (owner 2026-12-23, later the same day): Kindle A2K4V9JKAGIR1M resubmitted with it 2026-12-23 19:05 UTC. Hardcover edition 2 (ASIN B0HXHBP1G9) is Live with the Roman title and linked to the Kindle on the bookshelf since 2026-12-24.
 - **Price:** hardcover $22.99, Kindle $3.99 + KDP Select. We make no sales promise.
 
 ## Hardcover description, first line only (KDP rule for a new edition with a new title)
