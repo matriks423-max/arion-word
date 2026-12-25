@@ -1,6 +1,6 @@
 # Promo texts: Book I free days, 2-6 January 2027 (Pacific time)
 
-DRAFTS. Nothing here is posted until Toms says yes. Before posting, check that the Kindle really shows $0.00.
+APPROVED by Toms 2026-12-25 ("Yes, post them"): post on 2 January by the scheduled task arion-world-free-days-post. Before posting, check that the Kindle really shows $0.00.
 Free window in Riga time: 2 January 10:00 to 7 January 10:00.
 
 Links: Book I https://www.amazon.com/dp/B0HVY42LJ3 | Book II https://www.amazon.com/dp/B0HXFV21X5 | Book III https://www.amazon.com/dp/B0HXHHQTRJ
