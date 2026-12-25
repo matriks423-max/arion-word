@@ -10,7 +10,7 @@
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).
-- **ISBN:** hardcover not made yet (KDP free ISBN; slot opens Sunday 2026-12-27 00:00 UTC). Kindle A2U3DUSL7QPZGL submitted 2026-12-23 at $3.99 + KDP Select, 70%, DRM on, series number 3, in review.
+- **ISBN:** hardcover not made yet (KDP free ISBN; slot opens Sunday 2026-12-27 00:00 UTC). Kindle A2U3DUSL7QPZGL submitted 2026-12-23 at $3.99 + KDP Select, 70%, DRM on, series number 3. Live since 2026-12-24 (ASIN B0HXHHQTRJ).
 - **Price:** hardcover $22.99, Kindle $3.99 + KDP Select (owner's pick, same as Books I and II). We make no sales promise.
 
 ## Description (paste as is)
