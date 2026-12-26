@@ -10,7 +10,7 @@
 - **Language:** English
 - **Audience:** adult; no sexually explicit content
 - **AI-generated content (KDP form):** YES. Text: AI-generated, edited by the author. Images: AI-generated (interior plates + cover art).
-- **ISBN:** 9798156097951 (KDP free hardcover ISBN). Hardcover YCPNQ0KS3AA (ASIN B0HXR97LCC) submitted 2026-12-23 under the OLD title: rename it within 72 h of going live. Kindle AD8CTQMUIKQ3 renamed and resubmitted 2026-12-23. ROMAN numerals (owner 2026-12-23, later the same day): Kindle AD8CTQMUIKQ3 resubmitted with it 2026-12-23 19:05 UTC. The hardcover still carries the earlier title until Amazon finishes publishing; scheduled task arion-world-hardcover-followup replaces title, cover and files. Uploaded interior was a JPEG-recompressed copy (8.3 MB, upload cap 10 MB).
+- **ISBN:** 9798156097951 (KDP free hardcover ISBN). Hardcover YCPNQ0KS3AA (ASIN B0HXR97LCC) went live under the old title; Roman title, interior-upload.pdf and cover.pdf resubmitted 2026-12-26 08:16 UTC (updates in review). Next: link it to the Kindle once Live. Kindle AD8CTQMUIKQ3 renamed and resubmitted 2026-12-23. ROMAN numerals (owner 2026-12-23, later the same day): Kindle AD8CTQMUIKQ3 resubmitted with it 2026-12-23 19:05 UTC. Uploaded interior was a JPEG-recompressed copy (8.3 MB, upload cap 10 MB).
 - **Price:** hardcover $22.99, Kindle $3.99 + KDP Select (owner's pick). We make no sales promise.
 
 ## Description (paste as is)
