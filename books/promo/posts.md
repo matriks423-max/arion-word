@@ -30,3 +30,12 @@ Kairo Voss has a quiet life in the outer districts of Caelum City: market work, 
 
 Not usable now: Free Book Tips (now indiebookstories.com) wants 3 reviews; Self-Pub Man takes 1-2 months and wants follows; Book Angel did not load.
 No AI rule was found on either usable site, so the text says it openly.
+
+## Results (2 January 2027)
+
+KDP showed the Free Book Promotion "In Progress" (2 January 00:00 to 6 January 23:59 Pacific) before anything was posted.
+
+- Discord #general: posted 10:31 UTC, message 1588867370829488225 (free-wide.jpg + the text above).
+- YouTube episode 1: book line saved as the first line of the description about 10:33 UTC, checked after a reload. YouTube shows the link as plain text until the channel does its one-time verification for clickable links.
+- New Free Kindle Books: free form sent about 10:35 UTC, site answered "Your form was successfully submitted." A listing is not guaranteed.
+- Discount Book Man: free form sent about 10:35 UTC ($0.00, not featured), site answered "Thank you for submitting your book information." Requested date 4 January: the form did not accept 2 or 3 January.
